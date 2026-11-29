@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-11-28T23:39:02.458Z",
+  "updated_at": "2026-11-29T07:21:19.683Z",
   "results": [
     {
       "fiche": 1,
@@ -4810,7 +4810,7 @@
       "fiche": 88,
       "name": "Carmelose Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5517,7 +5517,7 @@
       "fiche": 103,
       "name": "Ceftolozana + Tazobactam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5719,11 +5719,11 @@
       "fiche": 110,
       "name": "Cetoprofeno (Base / Lisinato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
-          "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Cetoprofeno%20(Base%20%2F%20Lisinato)%22%20OR%20openfda.brand_name%3A%22Cetoprofeno%20(Base%20%2F%20Lisinato)%22"
+          "error": "500 Internal Server Error: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Cetoprofeno%20(Base%20%2F%20Lisinato)%22%20OR%20openfda.brand_name%3A%22Cetoprofeno%20(Base%20%2F%20Lisinato)%22"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -5968,7 +5968,7 @@
       "fiche": 115,
       "name": "Cinchocaína + Policresuleno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -6681,7 +6681,7 @@
       "fiche": 126,
       "name": "Clonazepam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6782,7 +6782,7 @@
           "source": "PubMed/NCBI",
           "id": "42772083",
           "title": "Management of Non-REM parasomnias: A systematic review of evidence-based treatment approaches.",
-          "published": "2026 Sep 17",
+          "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42772083/"
         },
         {
@@ -6808,11 +6808,32 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42772083,43064399,42624743,42454604,20301416"
+          "id": "43064399",
+          "title": "Prevalence and determinants of antiseizure medication dispensing among pregnant persons in the United States: A retrospective claims-based cohort study, 2004-2021.",
+          "published": "2026 Nov 20",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43064399/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43074400",
+          "title": "When trauma triggers a storm: a case report of refractory status dystonicus in a child.",
+          "published": "2026 Nov",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43074400/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42624743",
+          "title": "Anhedonia and neuropsychotropics: A pharmacovigilance-pharmacodynamic study.",
+          "published": "2026 Nov-Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42624743/"
         },
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "id": "34842811",
+          "title": "Benzodiazepines: Uses, Dangers, and Clinical Considerations.",
+          "published": "2021-11-10",
+          "doi": "10.3390/neurolint13040059",
+          "url": "https://europepmc.org/article/MED/34842811"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -9291,7 +9312,7 @@
       "fiche": 172,
       "name": "Dropropizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9394,7 +9415,7 @@
       "fiche": 176,
       "name": "Enalapril",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9554,7 +9575,7 @@
       "fiche": 177,
       "name": "Enoxaparina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9884,7 +9905,7 @@
       "fiche": 183,
       "name": "Escopolamina (Butilbrometo de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -10951,7 +10972,7 @@
       "fiche": 202,
       "name": "Fitomenadiona (Vitamina K1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13962,7 +13983,7 @@
       "fiche": 256,
       "name": "Isavuconazol (Sulfato de Isavuconazônio)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-22T01:16:11.138Z",
+      "searched_at": "2026-11-29T07:21:19.683Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
