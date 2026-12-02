@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-01T16:00:19.367Z",
+  "updated_at": "2026-12-02T15:05:24.287Z",
   "results": [
     {
       "fiche": 1,
@@ -4528,7 +4528,7 @@
       "fiche": 84,
       "name": "Captopril",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-25T08:28:26.060Z",
+      "searched_at": "2026-12-02T15:05:24.287Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -4662,7 +4662,11 @@
         },
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "id": "26172390",
+          "title": "A Comparative Effectiveness Meta-Analysis of Drugs for the Prophylaxis of Migraine Headache.",
+          "published": "2015-07-14",
+          "doi": "10.1371/journal.pone.0130733",
+          "url": "https://europepmc.org/article/MED/26172390"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -16275,7 +16279,7 @@
       "fiche": 289,
       "name": "Meropenem",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-25T08:28:26.060Z",
+      "searched_at": "2026-12-02T15:05:24.287Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16451,7 +16455,11 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43065408,42828091,42551115,42509614,42461095"
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43120126,43116008,43108909,43065408,42828091"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -26158,7 +26166,7 @@
       "fiche": 468,
       "name": "Romiplostim",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-25T08:28:26.060Z",
+      "searched_at": "2026-12-02T15:05:24.287Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -26285,6 +26293,10 @@
           "title": "Treatment of Relapsed/Refractory Aplastic Anemia.",
           "published": "2026 Nov",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43022164/"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
