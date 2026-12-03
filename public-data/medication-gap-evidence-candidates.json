@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-02T15:05:24.287Z",
+  "updated_at": "2026-12-03T17:15:59.613Z",
   "results": [
     {
       "fiche": 1,
@@ -279,7 +279,7 @@
       "fiche": 7,
       "name": "Ácido Ascórbico (Vitamina C)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -935,7 +935,7 @@
       "fiche": 21,
       "name": "Alfa-Dornase (Dornase Alfa)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -1156,7 +1156,7 @@
       "fiche": 24,
       "name": "Alprazolam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-26T16:50:47.993Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -2371,7 +2371,7 @@
       "fiche": 43,
       "name": "Atenolol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-26T03:32:21.345Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -2507,6 +2507,13 @@
           "title": "Management of complex head and neck infantile hemangioma with atenolol - A single-institution 5-year case series.",
           "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43014076/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43123366",
+          "title": "Occurrence, treatment attenuation and screening-level risk prioritisation of pharmaceutical emerging contaminants in conventional drinking water treatment plants in KwaZulu-Natal, South Africa.",
+          "published": "2026 Dec 2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123366/"
         },
         {
           "source": "Europe PMC",
@@ -3298,7 +3305,7 @@
       "fiche": 54,
       "name": "Benzilpenicilina Benzatina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5049,7 +5056,7 @@
       "fiche": 92,
       "name": "Cefaclor",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-26T03:32:21.345Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5300,12 +5307,8 @@
       "fiche": 95,
       "name": "Cefalotina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Cefalotina%20S%C3%B3dica%22%20OR%20openfda.brand_name%3A%22Cefalotina%20S%C3%B3dica%22"
@@ -5719,12 +5722,8 @@
       "fiche": 110,
       "name": "Cetoprofeno (Base / Lisinato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Cetoprofeno%20(Base%20%2F%20Lisinato)%22%20OR%20openfda.brand_name%3A%22Cetoprofeno%20(Base%20%2F%20Lisinato)%22"
@@ -7479,12 +7478,8 @@
       "fiche": 136,
       "name": "Colagenase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Colagenase%22%20OR%20openfda.brand_name%3A%22Colagenase%22"
@@ -7665,12 +7660,8 @@
       "fiche": 141,
       "name": "Complexo Protrombínico Concentrado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Complexo%20Protromb%C3%ADnico%20Concentrado%22%20OR%20openfda.brand_name%3A%22Complexo%20Protromb%C3%ADnico%20Concentrado%22"
@@ -8031,12 +8022,8 @@
       "fiche": 149,
       "name": "Deflazacorte",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Deflazacorte%22%20OR%20openfda.brand_name%3A%22Deflazacorte%22"
@@ -9391,7 +9378,7 @@
       "fiche": 174,
       "name": "Eculizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10992,7 +10979,7 @@
       "fiche": 203,
       "name": "Flucitosina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13059,7 +13046,7 @@
       "fiche": 230,
       "name": "Hidróxido de Alumínio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13111,12 +13098,8 @@
       "fiche": 233,
       "name": "Hidroxiquinolina + Trolamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Hidroxiquinolina%20%2B%20Trolamina%22%20OR%20openfda.brand_name%3A%22Hidroxiquinolina%20%2B%20Trolamina%22"
@@ -13178,7 +13161,7 @@
       "fiche": 235,
       "name": "Hidroxocobalamina (Vitamina B12)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13431,7 +13414,7 @@
       "fiche": 239,
       "name": "Iloprosta",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13685,7 +13668,7 @@
       "fiche": 243,
       "name": "Imunoglobulina Humana Anti-Hepatite B",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13959,7 +13942,7 @@
       "fiche": 253,
       "name": "Insulina NPH (Humana)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13979,7 +13962,7 @@
       "fiche": 254,
       "name": "Insulina Regular (Humana)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14211,7 +14194,7 @@
       "fiche": 259,
       "name": "Isossorbida (Dinitrato / Mononitrato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15137,12 +15120,8 @@
       "fiche": 270,
       "name": "Levodopa + Benserazida / Carbidopa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Levodopa%20%2B%20Benserazida%20%2F%20Carbidopa%22%20OR%20openfda.brand_name%3A%22Levodopa%20%2B%20Benserazida%20%2F%20Carbidopa%22"
@@ -15895,7 +15874,7 @@
       "fiche": 284,
       "name": "Macrogol 3350 / 4000 (PEG)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16984,12 +16963,8 @@
       "fiche": 298,
       "name": "Metronidazol / Benzoilmetronidazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Metronidazol%20%2F%20Benzoilmetronidazol%22%20OR%20openfda.brand_name%3A%22Metronidazol%20%2F%20Benzoilmetronidazol%22"
@@ -20222,12 +20197,8 @@
       "fiche": 358,
       "name": "Poractanto Alfa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Poractanto%20Alfa%22%20OR%20openfda.brand_name%3A%22Poractanto%20Alfa%22"
@@ -23714,7 +23685,7 @@
       "fiche": 423,
       "name": "Ticagrelor",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-26T03:32:21.345Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -23859,6 +23830,10 @@
           "title": "Antiplatelet monotherapy maintenance strategies after percutaneous coronary intervention in patients with coronary artery disease at high bleeding risk: a network meta-analysis.",
           "published": "2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43016639/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=41543395,43023523,43012287,43016639,42296561"
         },
         {
           "source": "Europe PMC",
@@ -24873,7 +24848,7 @@
       "fiche": 438,
       "name": "Valganciclovir",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-26T03:32:21.345Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -25025,6 +25000,20 @@
           "title": "Congenital cytomegalovirus after maternal non-primary infection: a brief case series highlighting a persistent diagnostic gap.",
           "published": "2026 Nov 20",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43062505/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43111316",
+          "title": "Cost-effectiveness of urine-based screening for congenital cytomegalovirus infection in newborns in Japan: focusing on hearing-related outcomes.",
+          "published": "2026 Nov 30",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43111316/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43122231",
+          "title": "Mycobacterium abscessus Subspecies Abscessus Pulmonary Disease in a Premature Infant with Cytomegalovirus Coinfection: A Case Report.",
+          "published": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43122231/"
         },
         {
           "source": "Europe PMC",
@@ -25214,7 +25203,7 @@
       "fiche": 442,
       "name": "Verapamil",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-26T16:50:47.993Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -25311,7 +25300,7 @@
           "source": "PubMed/NCBI",
           "id": "42861500",
           "title": "Multichannel Dysfunction Associated With a Dominant-Negative KCNH2 Missense Variant, p.G604S, Results in Action Potential Duration Prolongation and Early Afterdepolarizations in a Patient-Specific, Reengineered Cardiomyocyte Model of Type 2 Long-QT Syndrome.",
-          "published": "2026 Oct 12",
+          "published": "2026 Nov",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42861500/"
         },
         {
@@ -25337,11 +25326,26 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42731662,42861500,42958915,28722879,42780630"
+          "id": "42958915",
+          "title": "Tumour-anchored Purkinje-mediated ventricular tachycardia in a child with cardiac rhabdomyoma.",
+          "published": "2026 Oct 30",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42958915/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "openFDA drug label",
+          "id": "a43b23de-4150-4684-a4e3-384082417b3d",
+          "title": "Verapamil Hydrochloride / VERAPAMIL HYDROCHLORIDE",
+          "published": "20200325",
+          "route": [
+            "INTRAVENOUS"
+          ],
+          "dosage_and_administration": [
+            "DOSAGE AND ADMINISTRATION (For Intravenous Use Only) VERAPAMIL HYDROCHLORIDE INJECTION SHOULD BE GIVEN AS A SLOW INTRAVENOUS INJECTION OVER AT LEAST A TWO-MINUTE PERIOD OF TIME UNDER CONTINUOUS ELECTROCARDIOGRAPHIC (ECG) AND BLOOD PRESSURE MONITORING. The recommended intravenous doses of verapamil hydrochloride injection are as follows: Adult: Initial dose − 5 to 10 mg (0.075 to 0.15 mg/kg body weight) given as an intravenous bolus over at least 2 minutes. Repeat dose - 10 mg (0.15 mg/kg body weight) 30 minutes after the first dose if the initial response is not adequate. An optimal interval for subsequent I.V. doses has not been determined, and should be individualized for each patient. Older patients - The dose should be administered over at least 3 minutes to minimize the risk of untoward drug effects. Pediatric: Initial dose: 0 to 1 year: 0.1 to 0.2 mg/kg body weight (usual single dose range: 0.75 to 2 mg) should be administered as an intravenous bolus over at least 2 minutes under continuous ECG monitoring. 1 to 15 years: 0.1 to 0.3 mg/kg body weight (usual single dose range: 2 to 5 mg) should be administered as an intravenous bolus over at least 2 minutes. Do not exceed 5 mg. Repeat dose: 0 to 1 year: 0.1 to 0.2 mg/kg body weight (usual single dose range: 0.75 to 2 mg) 30 minutes after the first dose if the initial response is not adequate ( under continuous ECG monitoring ). An optimal interval for subsequent I.V. doses has not been determined, and should be individualized for each patient. 1 to 15 years: 0.1 to 0.3 mg/kg body weight (usual single dose range: 2 to 5 mg) 30 minutes after the first dose if the initial response is not adequate. Do not exceed 10 mg as a single dose. An optimal interval for subsequent I.V. doses has not been determined, and should be individualized for each patient. Note: Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit. Use only if solution is clear and vial seal is intact. Unused amount of solution should be discarded immediately following withdrawal of any portion of contents. For stability reasons this product is not recommended for dilution with Sodium Lactate Injection, USP in polyvinyl chloride bags. Verapamil is physically compatible and chemically stable for at least 24 hours at 25°C protected from light in most common large volume parenteral solutions. Admixing verapamil hydrochloride injection with albumin, amphotericin B, hydralazine hydrochloride and trimethoprim with sulfamethoxazole should be avoided. Verapamil hydrochloride injection will precipitate in any solution with a pH above 6.0."
+          ],
+          "pediatric_use": [
+            "Pediatric Use: Controlled studies with verapamil have not been conducted in pediatric patients, but uncontrolled experience with intravenous administration in more than 250 patients, about half under 12 months of age and about 25% newborn, indicates that results of treatment are similar to those in adults. In rare instances, however, severe hemodynamic side effects − some of them fatal – have occurred following the intravenous administration of verapamil to neonates and infants. Caution should therefore be used when administering verapamil to this group of pediatric patients. The most commonly used single doses in patients up to 12 months of age have ranged from 0.1 to 0.2 mg/kg of body weight, while in patients aged 1 to 15 years, the most commonly used single doses ranged from 0.1 to 0.3 mg/kg of body weight. Most of the patients received the lower dose of 0.1 mg/kg once, but in some cases, the dose was repeated once or twice every 10 to 30 minutes."
+          ],
+          "url": "https://open.fda.gov/apis/drug/label/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -26340,12 +26344,8 @@
       "fiche": 471,
       "name": "Fator XIII da Coagulação Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Fator%20XIII%20da%20Coagula%C3%A7%C3%A3o%20Humana%22%20OR%20openfda.brand_name%3A%22Fator%20XIII%20da%20Coagula%C3%A7%C3%A3o%20Humana%22"
@@ -26708,12 +26708,8 @@
       "fiche": 483,
       "name": "Carboximaltose Férrica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-01T16:00:19.367Z",
+      "searched_at": "2026-12-03T17:15:59.613Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Carboximaltose%20F%C3%A9rrica%22%20OR%20openfda.brand_name%3A%22Carboximaltose%20F%C3%A9rrica%22"
