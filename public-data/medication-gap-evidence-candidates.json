@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-04T21:18:45.615Z",
+  "updated_at": "2026-12-05T03:20:51.039Z",
   "results": [
     {
       "fiche": 1,
@@ -17315,7 +17315,7 @@
       "fiche": 301,
       "name": "Midazolam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-28T03:18:58.745Z",
+      "searched_at": "2026-12-05T03:20:51.039Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17552,6 +17552,34 @@
           "title": "A longitudinal data-driven approach to cluster tnreatment-resistant depressed patients treated with ketamine using immunomethylomics with 12 estimated immunological cell types.",
           "published": "2026 Nov 26",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43098226/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43130889",
+          "title": "Scoping Review of Paediatric Population Pharmacokinetic Models of Midazolam.",
+          "published": "2026 Dec 3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43130889/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43125984",
+          "title": "Demographic differences in the documentation of home rescue medication availability among children hospitalized for refractory convulsive status epilepticus.",
+          "published": "2026 Dec 2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43125984/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43117503",
+          "title": "Evaluation of buccal midazolam as premedication for pediatric general anesthesia: a single-arm study.",
+          "published": "2026 Dec 1",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43117503/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42945751",
+          "title": "Efficacy and safety of intranasal and buccal midazolam versus intravenous, intramuscular, and rectal benzodiazepines for the termination of acute seizures in children: a systematic review and meta-analysis.",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42945751/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
