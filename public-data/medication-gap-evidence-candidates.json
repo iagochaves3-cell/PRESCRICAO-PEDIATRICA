@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06T00:40:28.159Z",
+  "updated_at": "2026-12-06T09:18:56.846Z",
   "results": [
     {
       "fiche": 1,
@@ -4865,7 +4865,7 @@
       "fiche": 88,
       "name": "Carmelose Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5583,8 +5583,12 @@
       "fiche": 103,
       "name": "Ceftolozana + Tazobactam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ceftolozana%20%2B%20Tazobactam%22%20OR%20openfda.brand_name%3A%22Ceftolozana%20%2B%20Tazobactam%22"
@@ -6050,8 +6054,12 @@
       "fiche": 115,
       "name": "Cinchocaína + Policresuleno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Cinchoca%C3%ADna%20%2B%20Policresuleno%22%20OR%20openfda.brand_name%3A%22Cinchoca%C3%ADna%20%2B%20Policresuleno%22"
@@ -6789,7 +6797,7 @@
       "fiche": 126,
       "name": "Clonazepam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6942,6 +6950,10 @@
           "published": "2021-11-10",
           "doi": "10.3390/neurolint13040059",
           "url": "https://europepmc.org/article/MED/34842811"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42772083,43064399,43074400,42624743,42454604"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -9465,7 +9477,7 @@
       "fiche": 172,
       "name": "Dropropizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9564,7 +9576,7 @@
       "fiche": 176,
       "name": "Enalapril",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9709,10 +9721,6 @@
           "title": "PBPK Modeling of CES1-Activated Prodrugs Across Different Age Groups: Simultaneous Prodrug-Metabolite Prediction for Oseltamivir, Enalapril, and Cilazapril.",
           "published": "2026 Sep 23",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42942743/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -9724,7 +9732,7 @@
       "fiche": 177,
       "name": "Enoxaparina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -10054,7 +10062,7 @@
       "fiche": 183,
       "name": "Escopolamina (Butilbrometo de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11121,7 +11129,7 @@
       "fiche": 202,
       "name": "Fitomenadiona (Vitamina K1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -14241,7 +14249,7 @@
       "fiche": 256,
       "name": "Isavuconazol (Sulfato de Isavuconazônio)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-29T07:21:19.683Z",
+      "searched_at": "2026-12-06T09:18:56.846Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
