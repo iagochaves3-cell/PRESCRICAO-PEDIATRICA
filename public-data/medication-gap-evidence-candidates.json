@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06T18:20:06.410Z",
+  "updated_at": "2026-12-06T21:18:47.754Z",
   "results": [
     {
       "fiche": 1,
@@ -1707,12 +1707,8 @@
       "fiche": 30,
       "name": "Amilorida + Hidroclorotiazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Amilorida%20%2B%20Hidroclorotiazida%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Amilorida%20%2B%20Hidroclorotiazida%22%20OR%20openfda.brand_name%3A%22Amilorida%20%2B%20Hidroclorotiazida%22"
@@ -2086,12 +2082,8 @@
       "fiche": 36,
       "name": "Amoxicilina + Clavulanato de Potássio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Amoxicilina%20%2B%20Clavulanato%20de%20Pot%C3%A1ssio%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Amoxicilina%20%2B%20Clavulanato%20de%20Pot%C3%A1ssio%22%20OR%20openfda.brand_name%3A%22Amoxicilina%20%2B%20Clavulanato%20de%20Pot%C3%A1ssio%22"
@@ -7678,7 +7670,7 @@
       "fiche": 138,
       "name": "Colecalciferol (Vitamina D3)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7813,12 +7805,8 @@
       "fiche": 143,
       "name": "Crioprecipitado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Crioprecipitado%22%20OR%20openfda.brand_name%3A%22Crioprecipitado%22"
@@ -11181,7 +11169,7 @@
       "fiche": 203,
       "name": "Flucitosina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T21:18:42.075Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12687,7 +12675,7 @@
       "fiche": 220,
       "name": "Gluconato de Cálcio 10%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12707,7 +12695,7 @@
       "fiche": 221,
       "name": "Gramicidina + Triancinolona + Neomicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12727,7 +12715,7 @@
       "fiche": 222,
       "name": "Granisetrona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17751,11 +17739,11 @@
       "fiche": 302,
       "name": "Mikania Glomerata (Guaco)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Mikania%20Glomerata%20(Guaco)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -18125,11 +18113,11 @@
       "fiche": 307,
       "name": "Montelucaste de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Montelucaste%20de%20S%C3%B3dio%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -18494,12 +18482,8 @@
       "fiche": 314,
       "name": "Neomicina + Bacitracina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Neomicina%20%2B%20Bacitracina%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Neomicina%20%2B%20Bacitracina%22%20OR%20openfda.brand_name%3A%22Neomicina%20%2B%20Bacitracina%22"
@@ -19268,12 +19252,8 @@
       "fiche": 330,
       "name": "Omalizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Omalizumabe%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Omalizumabe%22%20OR%20openfda.brand_name%3A%22Omalizumabe%22"
@@ -19757,12 +19737,8 @@
       "fiche": 337,
       "name": "Oxigênio Medicinal",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Oxig%C3%AAnio%20Medicinal%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Oxig%C3%AAnio%20Medicinal%22%20OR%20openfda.brand_name%3A%22Oxig%C3%AAnio%20Medicinal%22"
@@ -20179,12 +20155,8 @@
       "fiche": 344,
       "name": "Petidina (Meperidina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Petidina%20(Meperidina)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Petidina%20(Meperidina)%22%20OR%20openfda.brand_name%3A%22Petidina%20(Meperidina)%22"
@@ -20199,12 +20171,8 @@
       "fiche": 345,
       "name": "Picossulfato de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Picossulfato%20de%20S%C3%B3dio%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Picossulfato%20de%20S%C3%B3dio%22%20OR%20openfda.brand_name%3A%22Picossulfato%20de%20S%C3%B3dio%22"
@@ -20551,11 +20519,11 @@
       "fiche": 353,
       "name": "Pirvínio (Pamoato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Pirv%C3%ADnio%20(Pamoato)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -20669,12 +20637,8 @@
       "fiche": 357,
       "name": "Polimixina B + Neomicina + Fluocinolona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Polimixina%20B%20%2B%20Neomicina%20%2B%20Fluocinolona%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Polimixina%20B%20%2B%20Neomicina%20%2B%20Fluocinolona%22%20OR%20openfda.brand_name%3A%22Polimixina%20B%20%2B%20Neomicina%20%2B%20Fluocinolona%22"
@@ -22993,12 +22957,8 @@
       "fiche": 387,
       "name": "Simeticona (Dimeticona)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Simeticona%20(Dimeticona)%22%20OR%20openfda.brand_name%3A%22Simeticona%20(Dimeticona)%22"
@@ -23029,12 +22989,8 @@
       "fiche": 389,
       "name": "Solução de Ringer com Lactato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Solu%C3%A7%C3%A3o%20de%20Ringer%20com%20Lactato%22%20OR%20openfda.brand_name%3A%22Solu%C3%A7%C3%A3o%20de%20Ringer%20com%20Lactato%22"
@@ -23109,12 +23065,8 @@
       "fiche": 393,
       "name": "Soro Antibotulínico AB Bivalente",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Soro%20Antibotul%C3%ADnico%20AB%20Bivalente%22%20OR%20openfda.brand_name%3A%22Soro%20Antibotul%C3%ADnico%20AB%20Bivalente%22"
@@ -23145,12 +23097,8 @@
       "fiche": 395,
       "name": "Soro Antidiftérico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Soro%20Antidift%C3%A9rico%22%20OR%20openfda.brand_name%3A%22Soro%20Antidift%C3%A9rico%22"
@@ -23181,12 +23129,8 @@
       "fiche": 397,
       "name": "Soro Antiescorpiônico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Soro%20Antiescorpi%C3%B4nico%22%20OR%20openfda.brand_name%3A%22Soro%20Antiescorpi%C3%B4nico%22"
@@ -23501,12 +23445,8 @@
       "fiche": 406,
       "name": "Sulfametoxazol + Trimetoprima (Co-Trimoxazol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Sulfametoxazol%20%2B%20Trimetoprima%20(Co-Trimoxazol)%22%20OR%20openfda.brand_name%3A%22Sulfametoxazol%20%2B%20Trimetoprima%20(Co-Trimoxazol)%22"
@@ -24306,12 +24246,8 @@
       "fiche": 422,
       "name": "Tiamina (Vitamina B1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Tiamina%20(Vitamina%20B1)%22%20OR%20openfda.brand_name%3A%22Tiamina%20(Vitamina%20B1)%22"
@@ -25306,12 +25242,8 @@
       "fiche": 434,
       "name": "Triancinolona Acetonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Triancinolona%20Acetonida%22%20OR%20openfda.brand_name%3A%22Triancinolona%20Acetonida%22"
@@ -26412,7 +26344,7 @@
       "fiche": 453,
       "name": "Rivastigmina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26503,7 +26435,7 @@
       "fiche": 457,
       "name": "Mepolizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26523,7 +26455,7 @@
       "fiche": 458,
       "name": "Benralizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26654,12 +26586,8 @@
       "fiche": 461,
       "name": "Glicopirrônio (Brometo)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-05T18:20:30.011Z",
+      "searched_at": "2026-12-06T21:18:47.754Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Glicopirr%C3%B4nio%20(Brometo)%22%20OR%20openfda.brand_name%3A%22Glicopirr%C3%B4nio%20(Brometo)%22"
