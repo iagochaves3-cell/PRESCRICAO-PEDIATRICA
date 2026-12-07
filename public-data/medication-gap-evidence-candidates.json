@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07T00:40:32.589Z",
+  "updated_at": "2026-12-07T09:24:54.599Z",
   "results": [
     {
       "fiche": 1,
@@ -5595,7 +5595,7 @@
       "fiche": 103,
       "name": "Ceftolozana + Tazobactam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T09:18:56.846Z",
+      "searched_at": "2026-12-07T09:24:54.599Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6066,7 +6066,7 @@
       "fiche": 115,
       "name": "Cinchocaína + Policresuleno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T09:18:56.846Z",
+      "searched_at": "2026-12-07T09:24:54.599Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11949,7 +11949,7 @@
       "fiche": 214,
       "name": "Galsulfase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-30T08:13:22.051Z",
+      "searched_at": "2026-12-07T09:24:54.599Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12048,6 +12048,13 @@
           "title": "Mucopolysaccharidosis (MPS) type VI: A case series to assess the efficacy of enzyme replacement therapy and to guide precision-based medicine in the IRISH paediatric cohort.",
           "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42959617/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43121644",
+          "title": "Implementation of therapeutic guidelines for mucopolysaccharidosis IVA and VI in public health institutions in Brazil: real-world challenges and opportunities.",
+          "published": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43121644/"
         },
         {
           "source": "Europe PMC",
@@ -17342,7 +17349,7 @@
       "fiche": 300,
       "name": "Miconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-11-30T08:13:22.051Z",
+      "searched_at": "2026-12-07T09:24:54.599Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17435,7 +17442,7 @@
         },
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Miconazol%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
