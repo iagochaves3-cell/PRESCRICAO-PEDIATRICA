@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07T21:19:00.595Z",
+  "updated_at": "2026-12-08T03:21:45.864Z",
   "results": [
     {
       "fiche": 1,
@@ -15770,7 +15770,7 @@
       "fiche": 279,
       "name": "Lítio (Carbonato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-07T00:40:32.589Z",
+      "searched_at": "2026-12-08T03:21:45.864Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -18955,7 +18955,7 @@
       "fiche": 324,
       "name": "Noradrenalina (Norepinefrina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-07T00:40:32.589Z",
+      "searched_at": "2026-12-08T03:21:45.864Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -19151,7 +19151,7 @@
       "fiche": 328,
       "name": "Óleo Mineral (Petrolato Líquido)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-07T00:40:32.589Z",
+      "searched_at": "2026-12-08T03:21:45.864Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
