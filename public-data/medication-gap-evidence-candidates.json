@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09T03:26:40.245Z",
+  "updated_at": "2026-12-09T15:22:52.409Z",
   "results": [
     {
       "fiche": 1,
@@ -4567,7 +4567,7 @@
       "fiche": 84,
       "name": "Captopril",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-02T15:05:24.287Z",
+      "searched_at": "2026-12-09T15:22:52.409Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -4706,6 +4706,10 @@
           "published": "2015-07-14",
           "doi": "10.1371/journal.pone.0130733",
           "url": "https://europepmc.org/article/MED/26172390"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -16505,7 +16509,7 @@
       "fiche": 289,
       "name": "Meropenem",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-02T15:05:24.287Z",
+      "searched_at": "2026-12-09T15:22:52.409Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16681,7 +16685,7 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43120126,43116008,43108909,43065408,42828091"
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43150534,43151981,43120126,43007010,42880235"
         },
         {
           "source": "Europe PMC",
@@ -26708,7 +26712,7 @@
       "fiche": 468,
       "name": "Romiplostim",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-02T15:05:24.287Z",
+      "searched_at": "2026-12-09T15:22:52.409Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
