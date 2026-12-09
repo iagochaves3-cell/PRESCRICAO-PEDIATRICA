@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09T18:23:55.736Z",
+  "updated_at": "2026-12-09T21:20:11.018Z",
   "results": [
     {
       "fiche": 1,
@@ -12666,7 +12666,7 @@
       "fiche": 221,
       "name": "Gramicidina + Triancinolona + Neomicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-08T21:19:12.083Z",
+      "searched_at": "2026-12-09T21:20:11.018Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27270,7 +27270,7 @@
       "fiche": 484,
       "name": "Azul de Metileno (Cloreto de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-08T21:19:12.083Z",
+      "searched_at": "2026-12-09T21:20:11.018Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
