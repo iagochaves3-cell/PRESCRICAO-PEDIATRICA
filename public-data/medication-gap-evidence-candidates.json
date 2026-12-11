@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10T21:21:07.797Z",
+  "updated_at": "2026-12-11T12:28:59.411Z",
   "results": [
     {
       "fiche": 1,
@@ -2931,7 +2931,7 @@
       "fiche": 49,
       "name": "Aztreonam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T12:25:38.308Z",
+      "searched_at": "2026-12-11T12:28:59.411Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -2951,7 +2951,7 @@
           "source": "PubMed/NCBI",
           "id": "42732892",
           "title": "Beta-Lactam Dose Optimization Using Therapeutic Drug Monitoring in Pediatric Patients.",
-          "published": "2026 Sep 14",
+          "published": "2026 Dec 1",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42732892/"
         },
         {
@@ -3122,7 +3122,24 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "The operation was aborted due to timeout"
+          "id": "42547924",
+          "title": "Nonfermenting Gram-negative Bacilli Other Than Pseudomonas and Acinetobacter Species in Pediatric Blood Cultures: A Multicenter European Analysis.",
+          "published": "2027 Jan 1",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42547924/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42880498",
+          "title": "Eleven-year surveillance of Pseudomonas aeruginosa infections and antimicrobial resistance trends in a Portuguese tertiary hospital, 2014 - 2024: Trends and insights into novel agents.",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42880498/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43140707",
+          "title": "Ceftazidime-avibactam plus aztreonam for recurrent NDM-Producing Klebsiella pneumoniae infection following polymyxin B exposure in an extremely preterm infant: a case report.",
+          "published": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140707/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -9868,7 +9885,7 @@
       "fiche": 182,
       "name": "Escitalopram",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T12:25:38.308Z",
+      "searched_at": "2026-12-11T12:28:59.411Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10033,7 +10050,11 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42887787,42716345,43014332,43008763,42762244"
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42887787,42349740,42716345,43144736,43014332"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -11555,7 +11576,7 @@
       "fiche": 210,
       "name": "Formoterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T12:25:38.308Z",
+      "searched_at": "2026-12-11T12:28:59.411Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11690,8 +11711,8 @@
         {
           "source": "PubMed/NCBI",
           "id": "42988388",
-          "title": "2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes.",
-          "published": "2026 Nov 5",
+          "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: executive summary and key changes. From population evidence to personalised asthma care.",
+          "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42988388/"
         },
         {
@@ -11732,8 +11753,18 @@
           "url": "https://open.fda.gov/apis/drug/label/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "PubMed/NCBI",
+          "id": "43162116",
+          "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: Executive Summary and Key Changes. From Population Evidence to Personalized Asthma Care.",
+          "published": "2026 Dec 9",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162116/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43166977",
+          "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: Executive Summary and Key Changes. From Population Evidence to Personalized Asthma Care.",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43166977/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -21339,7 +21370,7 @@
       "fiche": 368,
       "name": "Propofol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T12:25:38.308Z",
+      "searched_at": "2026-12-11T12:28:59.411Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -21570,6 +21601,24 @@
           "title": "Nursing Care of Perioperative Malignant Hyperthermia in a Pediatric Ptosis Patient: A Case Report.",
           "published": "2026 Dec 1",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43117323/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43019874",
+          "title": "Inhaled anesthetics and severe neurologic complications in individuals with Venezuelan maternal ancestry carrying the mitochondrial MT-ND4 m.11232 T > C variant: a systematic review.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43019874/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42880023",
+          "title": "Continuous propofol infusion for severe pediatric traumatic brain injury: A single-institution retrospective observational study.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42880023/"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -24407,7 +24456,7 @@
       "fiche": 425,
       "name": "Timolol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T12:25:38.308Z",
+      "searched_at": "2026-12-11T12:28:59.411Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -24571,6 +24620,13 @@
           "title": "Social Determinants of Health in Infantile Hemangioma Care: A 10-Year Retrospective Study.",
           "published": "2026 Nov 22",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43068916/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43161238",
+          "title": "Correction to \"Population PK and Exposure-Response Analyses of Topical Timolol Maleate Gel in Healthy Volunteers and Infants with Superficial Infantile Hemangioma\".",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161238/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -24974,7 +25030,7 @@
       "fiche": 433,
       "name": "Tramadol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T12:25:38.308Z",
+      "searched_at": "2026-12-11T12:28:59.411Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -25173,6 +25229,13 @@
           "title": "Opioid Use and Breastfeeding: A Review of Literature.",
           "published": "2026 Dec 2",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43126246/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43150836",
+          "title": "The Existence of Treatment Response Heterogeneity Should Neither Be Dismissed Nor Presumed: Illustration in Multi-Period Crossover Design Trials of Metabolic, Nutritional, Glycemic, and Pharmacologic Interventions.",
+          "published": "2027 Jan-Feb",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43150836/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
