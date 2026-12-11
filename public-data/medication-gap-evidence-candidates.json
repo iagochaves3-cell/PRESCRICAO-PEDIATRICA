@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11T18:25:56.098Z",
+  "updated_at": "2026-12-11T21:20:20.732Z",
   "results": [
     {
       "fiche": 1,
@@ -714,7 +714,7 @@
       "fiche": 18,
       "name": "Agalsidase Beta",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -813,10 +813,6 @@
           "title": "Anti-Drug Antibodies in Patients with Fabry Disease Treated with Agalsidase-Alpha or -Beta: A Retrospective Italian Multicenter Study.",
           "published": "2026 Nov 5",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43027371/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -4560,7 +4556,7 @@
       "fiche": 83,
       "name": "Canabidiol (CBD)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4738,7 +4734,7 @@
       "fiche": 85,
       "name": "Carbamazepina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4815,7 +4811,7 @@
       "fiche": 86,
       "name": "Carbocisteína",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4846,7 +4842,7 @@
       "fiche": 87,
       "name": "Carbonato de Cálcio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4855,10 +4851,6 @@
           "published": "2014-04-01",
           "doi": "10.5935/1678-9741.20140030",
           "url": "https://europepmc.org/article/MED/25140479"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -4906,7 +4898,7 @@
       "fiche": 90,
       "name": "Carvedilol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5066,10 +5058,6 @@
           "title": "Adult-Diagnosed NPHS1-Related FSGS: Two Cases Highlighting Diagnostic and Therapeutic Challenges.",
           "published": "2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43121777/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -5081,7 +5069,7 @@
       "fiche": 91,
       "name": "Caspofungina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5276,7 +5264,7 @@
       "fiche": 93,
       "name": "Cefadroxila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5311,7 +5299,7 @@
       "fiche": 94,
       "name": "Cefalexina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5410,7 +5398,7 @@
       "fiche": 97,
       "name": "Cefepima",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5457,7 +5445,7 @@
       "fiche": 99,
       "name": "Cefoxitina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5505,7 +5493,7 @@
       "fiche": 101,
       "name": "Ceftazidima",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5548,7 +5536,11 @@
         },
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "id": "43148055",
+          "title": "Use of ceftazidime-avibactam for multi-resistant microorganisms in pediatric infections: a realworld experience in Argentina.",
+          "published": "2026-01-01",
+          "doi": null,
+          "url": "https://europepmc.org/article/MED/43148055"
         },
         {
           "source": "openFDA drug label",
@@ -5564,7 +5556,7 @@
       "fiche": 102,
       "name": "Ceftazidima + Avibactam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5583,7 +5575,11 @@
         },
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "id": "43148055",
+          "title": "Use of ceftazidime-avibactam for multi-resistant microorganisms in pediatric infections: a realworld experience in Argentina.",
+          "published": "2026-01-01",
+          "doi": null,
+          "url": "https://europepmc.org/article/MED/43148055"
         },
         {
           "source": "openFDA drug label",
@@ -5647,7 +5643,7 @@
       "fiche": 106,
       "name": "Celecoxibe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5663,10 +5659,6 @@
           "title": "Cyclooxygenase 2 plays a role in Emdogain-induced proliferation.",
           "published": "2011 Feb",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20860590/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -5698,7 +5690,7 @@
       "fiche": 108,
       "name": "Cetirizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5740,10 +5732,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000569/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Cetirizina%22%20OR%20openfda.brand_name%3A%22Cetirizina%22"
         }
@@ -5757,7 +5745,7 @@
       "fiche": 109,
       "name": "Cetoconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5790,10 +5778,6 @@
           "published": "1988-01-01",
           "doi": null,
           "url": "https://europepmc.org/article/MED/3347114"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -5829,7 +5813,7 @@
       "fiche": 111,
       "name": "Cetotifeno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5838,10 +5822,6 @@
           "published": "2006-11-01",
           "doi": "10.1590/s0004-27492006000600013",
           "url": "https://europepmc.org/article/MED/17273679"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -5857,7 +5837,7 @@
       "fiche": 112,
       "name": "Ciclopirox Olamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5891,10 +5871,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/25728876/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ciclopirox%20Olamina%22%20OR%20openfda.brand_name%3A%22Ciclopirox%20Olamina%22"
         }
@@ -5908,7 +5884,7 @@
       "fiche": 113,
       "name": "Ciclosporina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5986,10 +5962,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/36402685/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ciclosporina%22%20OR%20openfda.brand_name%3A%22Ciclosporina%22"
         }
@@ -6003,7 +5975,7 @@
       "fiche": 114,
       "name": "Cimetidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6098,7 +6070,7 @@
       "fiche": 117,
       "name": "Ciprofloxacino",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -6161,7 +6133,7 @@
       "fiche": 118,
       "name": "Cisatracúrio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6217,7 +6189,7 @@
       "fiche": 120,
       "name": "Claritromicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6308,7 +6280,7 @@
       "fiche": 121,
       "name": "Clindamicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -6358,10 +6330,6 @@
           "url": "https://europepmc.org/article/MED/25567401"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Clindamicina%22%20OR%20openfda.brand_name%3A%22Clindamicina%22"
         }
@@ -6375,7 +6343,7 @@
       "fiche": 122,
       "name": "Clioquinol + Hidrocortisona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -6770,7 +6738,7 @@
       "fiche": 125,
       "name": "Clomipramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6786,10 +6754,6 @@
           "title": "Clomipramine.",
           "published": "2006",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000234/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -6973,7 +6937,7 @@
       "fiche": 127,
       "name": "Clonidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7057,7 +7021,7 @@
       "fiche": 128,
       "name": "Cloperastina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7088,7 +7052,7 @@
       "fiche": 129,
       "name": "Clopidogrel",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7266,6 +7230,13 @@
           "title": "Age-Related Differences in Claims-Coded Coronary Artery Abnormalities and Antithrombotic Management in Kawasaki Disease: A Nationwide Claims-Based Study in Korea.",
           "published": "2026 Nov 12",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43090898/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "40438939",
+          "title": "Comparison of TEG Parameters Between Clopidogrel-resistant Resistant and Nonresistant Groups.",
+          "published": "2027 Jan 1",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40438939/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -7293,7 +7264,7 @@
       "fiche": 131,
       "name": "Cloreto de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7302,6 +7273,10 @@
           "published": "1978-02-01",
           "doi": null,
           "url": "https://europepmc.org/article/MED/663509"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -7317,7 +7292,7 @@
       "fiche": 132,
       "name": "Cloroquina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7394,7 +7369,7 @@
       "fiche": 133,
       "name": "Clorpromazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7451,6 +7426,10 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/27956327/"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Clorpromazina%22%20OR%20openfda.brand_name%3A%22Clorpromazina%22"
         }
@@ -7464,7 +7443,7 @@
       "fiche": 134,
       "name": "Clotrimazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7555,7 +7534,7 @@
       "fiche": 135,
       "name": "Codeína",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7595,7 +7574,7 @@
       "fiche": 137,
       "name": "Colchicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7674,7 +7653,7 @@
       "fiche": 139,
       "name": "Colestiramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7722,10 +7701,6 @@
           "published": "1980-01-01",
           "doi": null,
           "url": "https://europepmc.org/article/MED/7435128"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -7825,7 +7800,7 @@
       "fiche": 145,
       "name": "Dantroleno Sódico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7843,10 +7818,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/27633384/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Dantroleno%20S%C3%B3dico%22%20OR%20openfda.brand_name%3A%22Dantroleno%20S%C3%B3dico%22"
         }
@@ -7860,7 +7831,7 @@
       "fiche": 146,
       "name": "Daptomicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7927,7 +7898,7 @@
       "fiche": 147,
       "name": "Deferasirox",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8087,8 +8058,11 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43089746/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "PubMed/NCBI",
+          "id": "43156240",
+          "title": "Incidence of Adverse Drug Reactions Associated with Iron Chelating Agents Among Pediatric Patients with Thalassemia in a Public Tertiary Hospital.",
+          "published": "2026 Dec 9",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156240/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -8100,7 +8074,7 @@
       "fiche": 148,
       "name": "Deferoxamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8116,10 +8090,6 @@
           "published": "1985-01-01",
           "doi": null,
           "url": "https://europepmc.org/article/MED/3841934"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -8151,7 +8121,7 @@
       "fiche": 150,
       "name": "Deltametrina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8170,10 +8140,6 @@
           "url": "https://europepmc.org/article/MED/8272612"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Deltametrina%22%20OR%20openfda.brand_name%3A%22Deltametrina%22"
         }
@@ -8187,7 +8153,7 @@
       "fiche": 151,
       "name": "Desloratadina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8203,10 +8169,6 @@
           "published": "2016-09-13",
           "doi": "10.1016/j.bjorl.2016.08.009",
           "url": "https://europepmc.org/article/MED/27670203"
-        },
-        {
-          "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=27670203"
         },
         {
           "source": "Europe PMC",
@@ -8226,7 +8188,7 @@
       "fiche": 152,
       "name": "Desmopressina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8293,7 +8255,7 @@
       "fiche": 153,
       "name": "Desonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8320,7 +8282,7 @@
       "fiche": 154,
       "name": "Dexametasona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8391,10 +8353,6 @@
           "url": "https://europepmc.org/article/MED/27383928"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Dexametasona%22%20OR%20openfda.brand_name%3A%22Dexametasona%22"
         }
@@ -8408,7 +8366,7 @@
       "fiche": 155,
       "name": "Dexclorfeniramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8433,10 +8391,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/27670203/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Dexclorfeniramina%22%20OR%20openfda.brand_name%3A%22Dexclorfeniramina%22"
         }
@@ -8450,7 +8404,7 @@
       "fiche": 156,
       "name": "Dexmedetomidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8557,7 +8511,7 @@
       "fiche": 158,
       "name": "Diazepam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8682,7 +8636,7 @@
           "source": "PubMed/NCBI",
           "id": "42841453",
           "title": "Intrathecal Hydromorphone Dosing for Adolescent Spinal Fusion: A Prospective Dose-Escalation Study.",
-          "published": "2026 Oct 7",
+          "published": "2027 Jan",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42841453/"
         },
         {
@@ -8710,7 +8664,7 @@
           "source": "PubMed/NCBI",
           "id": "42988061",
           "title": "The anxiety-like behaviors in offspring female rats induced by maternal separation are associated with a bias towards kynurenine-kynurenic acid branch of hippocampus.",
-          "published": "2026 Nov 5",
+          "published": "2027 Feb 28",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42988061/"
         },
         {
@@ -8754,6 +8708,20 @@
           "title": "Population-Stratified Distributions of Post-Mortem Blood Drug Concentrations: An Epidemiological Framework for Contextual Interpretation.",
           "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42839309/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42901120",
+          "title": "Caregiver experience of diazepam nasal spray treatment in children aged 2-5 years.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42901120/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43144004",
+          "title": "Massive Noradrenaline Intravenous Bolus: Successful ICU Management of an Accidental Wrong-Drug Administration: A Case Report, Buea Regional Hospital.",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43144004/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -8765,7 +8733,7 @@
       "fiche": 159,
       "name": "Diazóxido",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8806,10 +8774,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/32226004/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Diaz%C3%B3xido%22%20OR%20openfda.brand_name%3A%22Diaz%C3%B3xido%22"
         }
@@ -8839,7 +8803,7 @@
       "fiche": 161,
       "name": "Difenidramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8873,10 +8837,6 @@
           "url": "https://europepmc.org/article/MED/5830622"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Difenidramina%22%20OR%20openfda.brand_name%3A%22Difenidramina%22"
         }
@@ -8890,7 +8850,7 @@
       "fiche": 162,
       "name": "Digoxina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8945,10 +8905,6 @@
           "title": "[Cardiac changes in children with AIDS].",
           "published": "1997 Apr",
           "url": "https://pubmed.ncbi.nlm.nih.gov/9497509/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -9109,7 +9065,7 @@
       "fiche": 164,
       "name": "Dimenidrinato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9117,10 +9073,6 @@
           "title": "Dimenhydrinate.",
           "published": "2006",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000927/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -9168,7 +9120,7 @@
       "fiche": 167,
       "name": "Dobutamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9218,10 +9170,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000708/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Dobutamina%22%20OR%20openfda.brand_name%3A%22Dobutamina%22"
         }
@@ -9235,7 +9183,7 @@
       "fiche": 168,
       "name": "Domperidona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9274,7 +9222,7 @@
       "fiche": 169,
       "name": "Dopamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9359,10 +9307,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43013601/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Dopamina%22%20OR%20openfda.brand_name%3A%22Dopamina%22"
         }
@@ -9376,7 +9320,7 @@
       "fiche": 170,
       "name": "Doxazosina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9403,7 +9347,7 @@
       "fiche": 171,
       "name": "Doxiciclina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9493,7 +9437,7 @@
       "fiche": 173,
       "name": "Ebastina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9764,7 +9708,7 @@
       "fiche": 179,
       "name": "Epinastina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9799,7 +9743,7 @@
       "fiche": 180,
       "name": "Eritromicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9856,6 +9800,10 @@
           "url": "https://europepmc.org/article/MED/10069109"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Eritromicina%22%20OR%20openfda.brand_name%3A%22Eritromicina%22"
         }
@@ -9869,8 +9817,12 @@
       "fiche": 181,
       "name": "Ertapenem Sódico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ertapenem%20S%C3%B3dico%22%20OR%20openfda.brand_name%3A%22Ertapenem%20S%C3%B3dico%22"
@@ -10228,7 +10180,7 @@
       "fiche": 185,
       "name": "Esomeprazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10260,7 +10212,7 @@
       "fiche": 186,
       "name": "Espiramicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10303,7 +10255,7 @@
       "fiche": 187,
       "name": "Espironolactona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10345,6 +10297,10 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000160/"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Espironolactona%22%20OR%20openfda.brand_name%3A%22Espironolactona%22"
         }
@@ -10358,7 +10314,7 @@
       "fiche": 188,
       "name": "Etambutol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10453,7 +10409,7 @@
       "fiche": 189,
       "name": "Etomidato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10502,10 +10458,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/27343784/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Etomidato%22%20OR%20openfda.brand_name%3A%22Etomidato%22"
         }
@@ -10535,7 +10487,7 @@
       "fiche": 191,
       "name": "Famotidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10585,6 +10537,10 @@
           "url": "https://europepmc.org/article/MED/12503271"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Famotidina%22%20OR%20openfda.brand_name%3A%22Famotidina%22"
         }
@@ -10614,7 +10570,7 @@
       "fiche": 193,
       "name": "Fenilefrina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10664,10 +10620,6 @@
           "url": "https://europepmc.org/article/MED/3827647"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Fenilefrina%22%20OR%20openfda.brand_name%3A%22Fenilefrina%22"
         }
@@ -10681,7 +10633,7 @@
       "fiche": 194,
       "name": "Fenitoína Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10709,7 +10661,7 @@
       "fiche": 195,
       "name": "Fenobarbital",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10787,6 +10739,10 @@
           "url": "https://europepmc.org/article/MED/995842"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Fenobarbital%22%20OR%20openfda.brand_name%3A%22Fenobarbital%22"
         }
@@ -10800,7 +10756,7 @@
       "fiche": 196,
       "name": "Fenoterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10878,6 +10834,10 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/36348141/"
         },
         {
+          "source": "PubMed/NCBI",
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42425549,42464428,40720815,39333660,36348141"
+        },
+        {
           "source": "Europe PMC",
           "error": "The operation was aborted due to timeout"
         },
@@ -10895,7 +10855,7 @@
       "fiche": 197,
       "name": "Fentanila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10945,10 +10905,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000281/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Fentanila%22%20OR%20openfda.brand_name%3A%22Fentanila%22"
         }
@@ -10978,7 +10934,7 @@
       "fiche": 199,
       "name": "Ferro Polimaltosado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10997,10 +10953,6 @@
           "url": "https://europepmc.org/article/MED/5315580"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ferro%20Polimaltosado%22%20OR%20openfda.brand_name%3A%22Ferro%20Polimaltosado%22"
         }
@@ -11014,7 +10966,7 @@
       "fiche": 200,
       "name": "Fexofenadina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11042,7 +10994,7 @@
       "fiche": 201,
       "name": "Filgrastim (G-CSF)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -11120,6 +11072,10 @@
           "url": "https://europepmc.org/article/MED/10597204"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Filgrastim%20(G-CSF)%22%20OR%20openfda.brand_name%3A%22Filgrastim%20(G-CSF)%22"
         }
@@ -11165,7 +11121,7 @@
       "fiche": 204,
       "name": "Fluconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -11450,7 +11406,7 @@
       "fiche": 207,
       "name": "Fluoxetina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -11500,10 +11456,6 @@
           "url": "https://europepmc.org/article/MED/8213289"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Fluoxetina%22%20OR%20openfda.brand_name%3A%22Fluoxetina%22"
         }
@@ -11533,7 +11485,7 @@
       "fiche": 209,
       "name": "Fomepizol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11557,10 +11509,6 @@
           "title": "[Acute intoxication in adults - what you should know].",
           "published": "2014 Jan",
           "url": "https://pubmed.ncbi.nlm.nih.gov/24390849/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -11796,7 +11744,7 @@
       "fiche": 212,
       "name": "Furosemida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11846,6 +11794,10 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/29999869/"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Furosemida%22%20OR%20openfda.brand_name%3A%22Furosemida%22"
         }
@@ -11859,7 +11811,7 @@
       "fiche": 213,
       "name": "Gabapentina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12270,7 +12222,7 @@
       "fiche": 216,
       "name": "Gentamicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12334,10 +12286,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/29519695/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Gentamicina%22%20OR%20openfda.brand_name%3A%22Gentamicina%22"
         }
@@ -12367,7 +12315,7 @@
       "fiche": 218,
       "name": "Glicose",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12883,7 +12831,7 @@
       "fiche": 224,
       "name": "Hedera Helix",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13032,7 +12980,7 @@
       "fiche": 226,
       "name": "Hidralazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13066,10 +13014,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000013/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Hidralazina%22%20OR%20openfda.brand_name%3A%22Hidralazina%22"
         }
@@ -13083,7 +13027,7 @@
       "fiche": 227,
       "name": "Hidroclorotiazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13150,7 +13094,7 @@
       "fiche": 228,
       "name": "Hidrocortisona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13231,7 +13175,7 @@
       "fiche": 229,
       "name": "Hidroxicloroquina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13394,7 +13338,7 @@
       "fiche": 234,
       "name": "Hidroxizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -13418,6 +13362,10 @@
           "published": "1966-12-01",
           "doi": null,
           "url": "https://europepmc.org/article/MED/4226573"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -13449,7 +13397,7 @@
       "fiche": 236,
       "name": "Ibuprofeno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13694,7 +13642,7 @@
       "fiche": 240,
       "name": "Imiglucerase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -13794,10 +13742,6 @@
           "published": "2012-09-14",
           "doi": "10.1007/s10545-012-9528-4",
           "url": "https://europepmc.org/article/MED/22976765"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -13809,7 +13753,7 @@
       "fiche": 241,
       "name": "Imipenem + Cilastatina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13869,7 +13813,7 @@
       "fiche": 242,
       "name": "Imipramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13917,6 +13861,10 @@
           "title": "Imipramine.",
           "published": "2006",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000239/"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -13980,7 +13928,7 @@
       "fiche": 246,
       "name": "Imunoglobulina Humana Intravenosa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13996,7 +13944,7 @@
       "fiche": 247,
       "name": "Indometacina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14053,6 +14001,10 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/33783460/"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Indometacina%22%20OR%20openfda.brand_name%3A%22Indometacina%22"
         }
@@ -14066,8 +14018,12 @@
       "fiche": 248,
       "name": "Insulina Asparte",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Insulina%20Asparte%22%20OR%20openfda.brand_name%3A%22Insulina%20Asparte%22"
@@ -14098,7 +14054,7 @@
       "fiche": 250,
       "name": "Insulina Glargina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14141,6 +14097,10 @@
           "url": "https://europepmc.org/article/MED/19128743"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Insulina%20Glargina%22%20OR%20openfda.brand_name%3A%22Insulina%20Glargina%22"
         }
@@ -14170,7 +14130,7 @@
       "fiche": 252,
       "name": "Insulina Lispro",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14234,7 +14194,7 @@
       "fiche": 255,
       "name": "Iodeto de Potássio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14278,7 +14238,7 @@
       "fiche": 257,
       "name": "Isoflurano",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14359,7 +14319,7 @@
       "fiche": 258,
       "name": "Isoniazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14470,7 +14430,7 @@
       "fiche": 260,
       "name": "Itraconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14565,7 +14525,7 @@
       "fiche": 261,
       "name": "Ivermectina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14669,7 +14629,7 @@
       "fiche": 263,
       "name": "Lacosamida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14688,6 +14648,10 @@
           "url": "https://europepmc.org/article/MED/25059264"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Lacosamida%22%20OR%20openfda.brand_name%3A%22Lacosamida%22"
         }
@@ -14701,7 +14665,7 @@
       "fiche": 264,
       "name": "Lactulose",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14843,6 +14807,13 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43095645/"
         },
         {
+          "source": "PubMed/NCBI",
+          "id": "43158598",
+          "title": "Ultra-processed food intake, Crohn's disease risk, and associated multi-omic profiles in first-degree relatives.",
+          "published": "2026 Dec 31",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158598/"
+        },
+        {
           "source": "Europe PMC",
           "error": "The operation was aborted due to timeout"
         }
@@ -14856,7 +14827,7 @@
       "fiche": 265,
       "name": "Lamotrigina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14906,6 +14877,10 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/30000327/"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Lamotrigina%22%20OR%20openfda.brand_name%3A%22Lamotrigina%22"
         }
@@ -14919,7 +14894,7 @@
       "fiche": 266,
       "name": "Lansoprazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15014,7 +14989,7 @@
       "fiche": 267,
       "name": "Laronidase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15121,6 +15096,10 @@
             "8.4 Pediatric Use The safety and effectiveness of ALDURAZYME have been established for the treatment of pediatric patients with Hurler and Hurler-Scheie forms of Mucopolysaccharidosis I (MPS I) and the treatment of pediatric patients with the Scheie form of MPS I who have moderate to severe symptoms. The safety and effectiveness ALDURAZYME for the treatment of mildly affected pediatric patients with the Scheie form have not been established. Use of ALDURAZYME for these indications is supported by evidence from an adequate and well-controlled clinical study (Study1) with an open label extension (Study 2) in adult and pediatric patients with MPS I, and from an open label, uncontrolled clinical study in pediatric patients with MPS I, 6 months to 5 years of age (Study 3). The safety and effectiveness of ALDURAZYME in pediatric patients 6 months of age to 5 years of age was found to be similar to pediatric patients 6 to 18 years of age and adults for these indications [see Adverse Reactions (6.1) , Clinical Studies (14) ]."
           ],
           "url": "https://open.fda.gov/apis/drug/label/"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -15132,7 +15111,7 @@
       "fiche": 268,
       "name": "Levetiracetam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15348,6 +15327,31 @@
           "title": "Response to: \"A critical appraisal of principal component analysis of antiseizure medication-induced hostility/aggression and factor analysis of levetiracetam\".",
           "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42379924/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42933319",
+          "title": "Patient-reported adverse effects of selected newer-generation antiseizure medications: comparison of monotherapy and dual therapy in patients with epilepsy.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42933319/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42913112",
+          "title": "Clinical implications of Brivaracetam Cross-Reactivity with levetiracetam immunoassay.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42913112/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43146278",
+          "title": "Association of Adjunctive Lacosamide Added to Levetiracetam versus Continued Levetiracetam Monotherapy with Seizure Control in Patients Aged ≥16 Years with Focal Epilepsy: A Retrospective Observational Study.",
+          "published": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43146278/"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -15359,7 +15363,7 @@
       "fiche": 269,
       "name": "Levocetirizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15375,6 +15379,10 @@
           "title": "[Rhinosinusitis in childhood].",
           "published": "2005 Jan-Apr",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16922043/"
+        },
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -15406,7 +15414,7 @@
       "fiche": 271,
       "name": "Levodropropizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15434,7 +15442,7 @@
       "fiche": 272,
       "name": "Levofloxacino",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15491,6 +15499,10 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/26343154/"
         },
         {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Levofloxacino%22%20OR%20openfda.brand_name%3A%22Levofloxacino%22"
         }
@@ -15504,7 +15516,7 @@
       "fiche": 273,
       "name": "Levomepromazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15580,7 +15592,7 @@
       "fiche": 275,
       "name": "Levotiroxina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -15596,7 +15608,7 @@
       "fiche": 276,
       "name": "Lidocaína",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15672,10 +15684,6 @@
           "title": "Comparison of the effects of remifentanil and remifentanil plus lidocaine on intubation conditions in intellectually disabled patients.",
           "published": "2014 Jul-Aug",
           "url": "https://pubmed.ncbi.nlm.nih.gov/24998111/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         },
         {
           "source": "openFDA drug label",
@@ -15926,7 +15934,7 @@
       "fiche": 282,
       "name": "Lorazepam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27687,7 +27695,7 @@
       "fiche": 494,
       "name": "Baloxavir Marboxil",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-04T21:18:45.615Z",
+      "searched_at": "2026-12-11T21:20:20.732Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
