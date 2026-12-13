@@ -1,17 +1,13 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-13T18:24:04.381Z",
+  "updated_at": "2026-12-13T21:19:44.381Z",
   "results": [
     {
       "fiche": 1,
       "name": "Acebrofilina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Acebrofilina%22%20OR%20openfda.brand_name%3A%22Acebrofilina%22"
@@ -315,7 +311,7 @@
       "fiche": 8,
       "name": "Ácido Fólico (Vitamina B9)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -335,7 +331,7 @@
       "fiche": 9,
       "name": "Ácido Folínico (Folinato de Cálcio)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -627,12 +623,8 @@
       "fiche": 15,
       "name": "Ácido Valproico / Valproato de Sódio /",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22%C3%81cido%20Valproico%20%2F%20Valproato%20de%20S%C3%B3dio%20%2F%22%20OR%20openfda.brand_name%3A%22%C3%81cido%20Valproico%20%2F%20Valproato%20de%20S%C3%B3dio%20%2F%22"
@@ -714,12 +706,8 @@
       "fiche": 17,
       "name": "Adrenalina (Epinefrina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Adrenalina%20(Epinefrina)%22%20OR%20openfda.brand_name%3A%22Adrenalina%20(Epinefrina)%22"
@@ -1352,12 +1340,8 @@
       "fiche": 25,
       "name": "Alprostadil (Prostaglandina E1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Alprostadil%20(Prostaglandina%20E1)%22%20OR%20openfda.brand_name%3A%22Alprostadil%20(Prostaglandina%20E1)%22"
@@ -1723,7 +1707,7 @@
       "fiche": 30,
       "name": "Amilorida + Hidroclorotiazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -2094,8 +2078,12 @@
       "fiche": 36,
       "name": "Amoxicilina + Clavulanato de Potássio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Amoxicilina%20%2B%20Clavulanato%20de%20Pot%C3%A1ssio%22%20OR%20openfda.brand_name%3A%22Amoxicilina%20%2B%20Clavulanato%20de%20Pot%C3%A1ssio%22"
@@ -3763,7 +3751,7 @@
       "fiche": 63,
       "name": "Bimatoprosta",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4069,7 +4057,7 @@
       "fiche": 74,
       "name": "Bromoprida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5536,7 +5524,7 @@
       "fiche": 98,
       "name": "Cefotaxima Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7903,8 +7891,12 @@
       "fiche": 143,
       "name": "Crioprecipitado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Crioprecipitado%22%20OR%20openfda.brand_name%3A%22Crioprecipitado%22"
@@ -14131,12 +14123,8 @@
       "fiche": 244,
       "name": "Imunoglobulina Humana Antirrábica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Imunoglobulina%20Humana%20Antirr%C3%A1bica%22%20OR%20openfda.brand_name%3A%22Imunoglobulina%20Humana%20Antirr%C3%A1bica%22"
@@ -14151,12 +14139,8 @@
       "fiche": 245,
       "name": "Imunoglobulina Humana Antitetânica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Imunoglobulina%20Humana%20Antitet%C3%A2nica%22%20OR%20openfda.brand_name%3A%22Imunoglobulina%20Humana%20Antitet%C3%A2nica%22"
@@ -18710,7 +18694,7 @@
       "fiche": 314,
       "name": "Neomicina + Bacitracina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -19460,8 +19444,12 @@
       "fiche": 330,
       "name": "Omalizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Omalizumabe%22%20OR%20openfda.brand_name%3A%22Omalizumabe%22"
@@ -19959,8 +19947,12 @@
       "fiche": 337,
       "name": "Oxigênio Medicinal",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Oxig%C3%AAnio%20Medicinal%22%20OR%20openfda.brand_name%3A%22Oxig%C3%AAnio%20Medicinal%22"
@@ -20381,8 +20373,12 @@
       "fiche": 344,
       "name": "Petidina (Meperidina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Petidina%20(Meperidina)%22%20OR%20openfda.brand_name%3A%22Petidina%20(Meperidina)%22"
@@ -20397,8 +20393,12 @@
       "fiche": 345,
       "name": "Picossulfato de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Picossulfato%20de%20S%C3%B3dio%22%20OR%20openfda.brand_name%3A%22Picossulfato%20de%20S%C3%B3dio%22"
@@ -20847,8 +20847,12 @@
       "fiche": 357,
       "name": "Polimixina B + Neomicina + Fluocinolona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Polimixina%20B%20%2B%20Neomicina%20%2B%20Fluocinolona%22%20OR%20openfda.brand_name%3A%22Polimixina%20B%20%2B%20Neomicina%20%2B%20Fluocinolona%22"
@@ -21586,7 +21590,7 @@
       "fiche": 367,
       "name": "Propiltiouracila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -23224,8 +23228,12 @@
       "fiche": 387,
       "name": "Simeticona (Dimeticona)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Simeticona%20(Dimeticona)%22%20OR%20openfda.brand_name%3A%22Simeticona%20(Dimeticona)%22"
@@ -23256,8 +23264,12 @@
       "fiche": 389,
       "name": "Solução de Ringer com Lactato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Solu%C3%A7%C3%A3o%20de%20Ringer%20com%20Lactato%22%20OR%20openfda.brand_name%3A%22Solu%C3%A7%C3%A3o%20de%20Ringer%20com%20Lactato%22"
@@ -23332,8 +23344,12 @@
       "fiche": 393,
       "name": "Soro Antibotulínico AB Bivalente",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Soro%20Antibotul%C3%ADnico%20AB%20Bivalente%22%20OR%20openfda.brand_name%3A%22Soro%20Antibotul%C3%ADnico%20AB%20Bivalente%22"
@@ -23364,7 +23380,7 @@
       "fiche": 395,
       "name": "Soro Antidiftérico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -23396,8 +23412,12 @@
       "fiche": 397,
       "name": "Soro Antiescorpiônico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Soro%20Antiescorpi%C3%B4nico%22%20OR%20openfda.brand_name%3A%22Soro%20Antiescorpi%C3%B4nico%22"
@@ -23700,8 +23720,12 @@
       "fiche": 406,
       "name": "Sulfametoxazol + Trimetoprima (Co-Trimoxazol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Sulfametoxazol%20%2B%20Trimetoprima%20(Co-Trimoxazol)%22%20OR%20openfda.brand_name%3A%22Sulfametoxazol%20%2B%20Trimetoprima%20(Co-Trimoxazol)%22"
@@ -24513,7 +24537,7 @@
       "fiche": 422,
       "name": "Tiamina (Vitamina B1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -25519,8 +25543,12 @@
       "fiche": 434,
       "name": "Triancinolona Acetonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
+        {
+          "source": "Europe PMC",
+          "error": "The operation was aborted due to timeout"
+        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Triancinolona%20Acetonida%22%20OR%20openfda.brand_name%3A%22Triancinolona%20Acetonida%22"
@@ -25980,7 +26008,7 @@
       "fiche": 440,
       "name": "Varfarina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26871,7 +26899,7 @@
       "fiche": 461,
       "name": "Glicopirrônio (Brometo)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-06T21:18:47.754Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27192,7 +27220,7 @@
       "fiche": 469,
       "name": "Eltrombopague",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27276,7 +27304,7 @@
       "fiche": 474,
       "name": "Nirsevimabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27407,7 +27435,7 @@
       "fiche": 479,
       "name": "Micofenolato de Mofetila / Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27427,7 +27455,7 @@
       "fiche": 480,
       "name": "Metotrexato (Uso Imunossupressor)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27676,7 +27704,7 @@
       "fiche": 486,
       "name": "Ciclesonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27985,7 +28013,7 @@
       "fiche": 491,
       "name": "Fator IX da Coagulação Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -28005,7 +28033,7 @@
       "fiche": 492,
       "name": "Imunoglobulina Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T18:24:06.517Z",
+      "searched_at": "2026-12-13T21:19:44.381Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
