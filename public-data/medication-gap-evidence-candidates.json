@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14T00:48:25.792Z",
+  "updated_at": "2026-12-14T09:28:39.602Z",
   "results": [
     {
       "fiche": 1,
@@ -4965,7 +4965,7 @@
       "fiche": 88,
       "name": "Carmelose Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T09:22:26.665Z",
+      "searched_at": "2026-12-14T09:28:39.602Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9548,12 +9548,8 @@
       "fiche": 172,
       "name": "Dropropizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T09:22:26.665Z",
+      "searched_at": "2026-12-14T09:28:39.602Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Dropropizina%22%20OR%20openfda.brand_name%3A%22Dropropizina%22"
@@ -9829,7 +9825,7 @@
       "fiche": 177,
       "name": "Enoxaparina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T09:22:26.665Z",
+      "searched_at": "2026-12-14T09:28:39.602Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12063,7 +12059,7 @@
       "fiche": 214,
       "name": "Galsulfase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-07T09:24:54.599Z",
+      "searched_at": "2026-12-14T09:28:39.602Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12169,10 +12165,6 @@
           "title": "Implementation of therapeutic guidelines for mucopolysaccharidosis IVA and VI in public health institutions in Brazil: real-world challenges and opportunities.",
           "published": "2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43121644/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -14429,7 +14421,7 @@
       "fiche": 256,
       "name": "Isavuconazol (Sulfato de Isavuconazônio)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T09:22:26.665Z",
+      "searched_at": "2026-12-14T09:28:39.602Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17557,7 +17549,7 @@
       "fiche": 300,
       "name": "Miconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-07T09:24:54.599Z",
+      "searched_at": "2026-12-14T09:28:39.602Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
