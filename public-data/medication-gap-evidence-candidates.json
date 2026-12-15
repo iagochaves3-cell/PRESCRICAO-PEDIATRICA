@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15T12:30:00.113Z",
+  "updated_at": "2026-12-15T18:26:18.973Z",
   "results": [
     {
       "fiche": 1,
@@ -1348,7 +1348,7 @@
       "fiche": 26,
       "name": "Alteplase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-08T18:22:52.116Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -1461,6 +1461,10 @@
           "title": "Clinical Characteristics and In-Hospital Course of Symptomatic Intracranial Hemorrhage After Intravenous Alteplase in Older Adults with Acute Ischemic Stroke: A Retrospective Cohort Study.",
           "published": "2026 Oct 15",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42931147/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "error": "fetch failed"
         },
         {
           "source": "Europe PMC",
@@ -5560,7 +5564,7 @@
       "fiche": 100,
       "name": "Ceftarolina Fosamila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T18:24:37.323Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9619,7 +9623,7 @@
       "fiche": 175,
       "name": "Emulsão Lipídica 20%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T18:24:37.323Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11055,7 +11059,7 @@
       "fiche": 198,
       "name": "Ferro Aminoácido Quelato (Glicinato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T18:24:37.323Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16544,7 +16548,7 @@
       "fiche": 287,
       "name": "Mebeverina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T18:24:37.323Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16564,7 +16568,7 @@
       "fiche": 288,
       "name": "Meloxicam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-08T18:22:52.116Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17941,7 +17945,7 @@
       "fiche": 303,
       "name": "Milrinona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T18:24:37.323Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -22827,7 +22831,7 @@
       "fiche": 382,
       "name": "Salmeterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-08T18:22:52.116Z",
+      "searched_at": "2026-12-15T18:26:18.973Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
