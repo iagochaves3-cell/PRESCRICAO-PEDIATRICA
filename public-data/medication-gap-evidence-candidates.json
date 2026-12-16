@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16T18:19:04.381Z",
+  "updated_at": "2026-12-16T21:18:26.969Z",
   "results": [
     {
       "fiche": 1,
@@ -5582,11 +5582,11 @@
       "fiche": 100,
       "name": "Ceftarolina Fosamila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-16T21:18:26.969Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Ceftarolina%20Fosamila%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -9633,11 +9633,11 @@
       "fiche": 175,
       "name": "Emulsão Lipídica 20%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-16T21:18:26.969Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Emuls%C3%A3o%20Lip%C3%ADdica%2020%25%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -11073,11 +11073,11 @@
       "fiche": 198,
       "name": "Ferro Aminoácido Quelato (Glicinato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-16T21:18:26.969Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Ferro%20Amino%C3%A1cido%20Quelato%20(Glicinato%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -16558,7 +16558,7 @@
       "fiche": 287,
       "name": "Mebeverina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-16T21:18:26.969Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17951,7 +17951,7 @@
       "fiche": 303,
       "name": "Milrinona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-16T21:18:26.969Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
