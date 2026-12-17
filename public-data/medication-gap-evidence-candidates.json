@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17T18:18:45.882Z",
+  "updated_at": "2026-12-17T21:18:29.607Z",
   "results": [
     {
       "fiche": 1,
@@ -1176,7 +1176,7 @@
       "fiche": 24,
       "name": "Alprazolam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -1323,8 +1323,11 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/42979587/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "PubMed/NCBI",
+          "id": "43196043",
+          "title": "Clinical Characteristics and Outcomes of Pediatric Emergency Department Encounters With Positive Fentanyl Urine Drug Screens.",
+          "published": "2026 Nov",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43196043/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -2419,7 +2422,7 @@
       "fiche": 43,
       "name": "Atenolol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5213,7 +5216,7 @@
       "fiche": 92,
       "name": "Cefaclor",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5358,6 +5361,13 @@
           "title": "High-dose azithromycin exposure from 5 weeks of age is associated with greater body-weight gain and gut microbiota and fecal metabolome differences in mice.",
           "published": "2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43163355/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43169494",
+          "title": "Optimizing the Diagnostic Approach to Cephalosporin Allergy Testing trial: Protocol design and synopsis.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169494/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -5467,7 +5477,7 @@
       "fiche": 95,
       "name": "Cefalotina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5582,12 +5592,8 @@
       "fiche": 100,
       "name": "Ceftarolina Fosamila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T21:18:26.969Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Ceftarolina%20Fosamila%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ceftarolina%20Fosamila%22%20OR%20openfda.brand_name%3A%22Ceftarolina%20Fosamila%22"
@@ -7675,7 +7681,7 @@
       "fiche": 136,
       "name": "Colagenase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -8908,7 +8914,7 @@
       "fiche": 160,
       "name": "Diclofenaco (Potássico / Sódico /",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9209,7 +9215,7 @@
       "fiche": 165,
       "name": "Dimenidrinato + Piridoxina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9225,7 +9231,7 @@
       "fiche": 166,
       "name": "Dipirona Sódica (Metamizol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9625,12 +9631,8 @@
       "fiche": 175,
       "name": "Emulsão Lipídica 20%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T21:18:26.969Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Emuls%C3%A3o%20Lip%C3%ADdica%2020%25%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Emuls%C3%A3o%20Lip%C3%ADdica%2020%25%22%20OR%20openfda.brand_name%3A%22Emuls%C3%A3o%20Lip%C3%ADdica%2020%25%22"
@@ -11061,12 +11063,8 @@
       "fiche": 198,
       "name": "Ferro Aminoácido Quelato (Glicinato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T21:18:26.969Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Ferro%20Amino%C3%A1cido%20Quelato%20(Glicinato%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ferro%20Amino%C3%A1cido%20Quelato%20(Glicinato%22%20OR%20openfda.brand_name%3A%22Ferro%20Amino%C3%A1cido%20Quelato%20(Glicinato%22"
@@ -11363,7 +11361,7 @@
       "fiche": 205,
       "name": "Fludrocortisona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11623,7 +11621,7 @@
       "fiche": 208,
       "name": "Fluticasona (Furoato / Propionato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13507,7 +13505,7 @@
       "fiche": 233,
       "name": "Hidroxiquinolina + Trolamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -15587,7 +15585,7 @@
       "fiche": 270,
       "name": "Levodopa + Benserazida / Carbidopa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -16546,12 +16544,8 @@
       "fiche": 287,
       "name": "Mebeverina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T21:18:26.969Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Mebeverina%22%20OR%20openfda.brand_name%3A%22Mebeverina%22"
@@ -17939,12 +17933,8 @@
       "fiche": 303,
       "name": "Milrinona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T21:18:26.969Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Milrinona%22%20OR%20openfda.brand_name%3A%22Milrinona%22"
@@ -20843,7 +20833,7 @@
       "fiche": 358,
       "name": "Poractanto Alfa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -24553,7 +24543,7 @@
       "fiche": 423,
       "name": "Ticagrelor",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -25732,7 +25722,7 @@
       "fiche": 438,
       "name": "Valganciclovir",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -25900,8 +25890,11 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43122231/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "PubMed/NCBI",
+          "id": "42682177",
+          "title": "Treatment of Congenital Cytomegalovirus Beyond the Neonatal Period: A Single-Arm Meta-Analysis.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42682177/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -26087,7 +26080,7 @@
       "fiche": 442,
       "name": "Verapamil",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27264,7 +27257,7 @@
       "fiche": 471,
       "name": "Fator XIII da Coagulação Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27644,7 +27637,7 @@
       "fiche": 483,
       "name": "Carboximaltose Férrica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T18:25:36.035Z",
+      "searched_at": "2026-12-17T21:18:29.607Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
