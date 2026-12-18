@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17T21:18:29.607Z",
+  "updated_at": "2026-12-18T00:34:32.560Z",
   "results": [
     {
       "fiche": 1,
@@ -247,12 +247,8 @@
       "fiche": 5,
       "name": "Ácido Acetilsalicílico (AAS)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22%C3%81cido%20Acetilsalic%C3%ADlico%20(AAS)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22%C3%81cido%20Acetilsalic%C3%ADlico%20(AAS)%22%20OR%20openfda.brand_name%3A%22%C3%81cido%20Acetilsalic%C3%ADlico%20(AAS)%22"
@@ -3829,12 +3825,8 @@
       "fiche": 66,
       "name": "Bosentana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Bosentana%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Bosentana%22%20OR%20openfda.brand_name%3A%22Bosentana%22"
@@ -5789,12 +5781,8 @@
       "fiche": 107,
       "name": "Escetamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Escetamina%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Escetamina%22%20OR%20openfda.brand_name%3A%22Escetamina%22"
@@ -10695,12 +10683,8 @@
       "fiche": 192,
       "name": "Fator VIIa Recombinante",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Fator%20VIIa%20Recombinante%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Fator%20VIIa%20Recombinante%22%20OR%20openfda.brand_name%3A%22Fator%20VIIa%20Recombinante%22"
@@ -12816,7 +12800,7 @@
       "fiche": 221,
       "name": "Gramicidina + Triancinolona + Neomicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-10T21:21:07.797Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -19921,12 +19905,8 @@
       "fiche": 337,
       "name": "Oxigênio Medicinal",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Oxig%C3%AAnio%20Medicinal%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Oxig%C3%AAnio%20Medicinal%22%20OR%20openfda.brand_name%3A%22Oxig%C3%AAnio%20Medicinal%22"
@@ -20762,12 +20742,8 @@
       "fiche": 355,
       "name": "Poliestirenossulfonato de Cálcio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Poliestirenossulfonato%20de%20C%C3%A1lcio%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Poliestirenossulfonato%20de%20C%C3%A1lcio%22%20OR%20openfda.brand_name%3A%22Poliestirenossulfonato%20de%20C%C3%A1lcio%22"
@@ -23386,12 +23362,8 @@
       "fiche": 397,
       "name": "Soro Antiescorpiônico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Soro%20Antiescorpi%C3%B4nico%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Soro%20Antiescorpi%C3%B4nico%22%20OR%20openfda.brand_name%3A%22Soro%20Antiescorpi%C3%B4nico%22"
@@ -23702,12 +23674,8 @@
       "fiche": 406,
       "name": "Sulfametoxazol + Trimetoprima (Co-Trimoxazol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Sulfametoxazol%20%2B%20Trimetoprima%20(Co-Trimoxazol)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Sulfametoxazol%20%2B%20Trimetoprima%20(Co-Trimoxazol)%22%20OR%20openfda.brand_name%3A%22Sulfametoxazol%20%2B%20Trimetoprima%20(Co-Trimoxazol)%22"
@@ -26654,12 +26622,8 @@
       "fiche": 453,
       "name": "Rivastigmina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Rivastigmina%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Rivastigmina%22%20OR%20openfda.brand_name%3A%22Rivastigmina%22"
@@ -26749,12 +26713,8 @@
       "fiche": 457,
       "name": "Mepolizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Mepolizumabe%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Mepolizumabe%22%20OR%20openfda.brand_name%3A%22Mepolizumabe%22"
@@ -27364,12 +27324,8 @@
       "fiche": 476,
       "name": "Cloreto de Cálcio 10%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Cloreto%20de%20C%C3%A1lcio%2010%25%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Cloreto%20de%20C%C3%A1lcio%2010%25%22%20OR%20openfda.brand_name%3A%22Cloreto%20de%20C%C3%A1lcio%2010%25%22"
@@ -27697,12 +27653,8 @@
       "fiche": 486,
       "name": "Ciclesonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Ciclesonida%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Ciclesonida%22%20OR%20openfda.brand_name%3A%22Ciclesonida%22"
@@ -28006,12 +27958,8 @@
       "fiche": 491,
       "name": "Fator IX da Coagulação Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T00:34:04.245Z",
+      "searched_at": "2026-12-18T00:34:32.560Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Fator%20IX%20da%20Coagula%C3%A7%C3%A3o%20Humana%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
-        },
         {
           "source": "openFDA drug label",
           "error": "400 Bad Request: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Fator%20IX%20da%20Coagula%C3%A7%C3%A3o%20Humana%22%20OR%20openfda.brand_name%3A%22Fator%20IX%20da%20Coagula%C3%A7%C3%A3o%20Humana%22"
