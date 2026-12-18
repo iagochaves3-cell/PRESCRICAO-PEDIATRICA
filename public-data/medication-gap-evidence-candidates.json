@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18T00:34:32.560Z",
+  "updated_at": "2026-12-18T09:19:23.046Z",
   "results": [
     {
       "fiche": 1,
@@ -291,7 +291,7 @@
       "fiche": 7,
       "name": "Ácido Ascórbico (Vitamina C)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -3381,7 +3381,7 @@
       "fiche": 54,
       "name": "Benzilpenicilina Benzatina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -3401,7 +3401,7 @@
       "fiche": 55,
       "name": "Benzilpenicilina Potássica (Cristalina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4339,7 +4339,7 @@
       "fiche": 79,
       "name": "Cafeína (Citrato de Cafeína)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5485,7 +5485,7 @@
       "fiche": 96,
       "name": "Cefazolina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7843,11 +7843,11 @@
       "fiche": 141,
       "name": "Complexo Protrombínico Concentrado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Complexo%20Protromb%C3%ADnico%20Concentrado%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Complexo%20Protromb%C3%ADnico%20Concentrado%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -8606,11 +8606,11 @@
       "fiche": 157,
       "name": "Dexpantenol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Dexpantenol%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Dexpantenol%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -11860,11 +11860,11 @@
       "fiche": 211,
       "name": "Fosfomicina Trometamol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Fosfomicina%20Trometamol%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Fosfomicina%20Trometamol%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -12452,11 +12452,11 @@
       "fiche": 217,
       "name": "Glicerina (Glicerol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Glicerina%20(Glicerol)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Glicerina%20(Glicerol)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -13797,11 +13797,11 @@
       "fiche": 239,
       "name": "Iloprosta",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Iloprosta%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Iloprosta%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -14581,11 +14581,11 @@
       "fiche": 259,
       "name": "Isossorbida (Dinitrato / Mononitrato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Isossorbida%20(Dinitrato%20%2F%20Mononitrato)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Isossorbida%20(Dinitrato%20%2F%20Mononitrato)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -15963,11 +15963,11 @@
       "fiche": 279,
       "name": "Lítio (Carbonato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22L%C3%ADtio%20(Carbonato)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22L%C3%ADtio%20(Carbonato)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -18892,11 +18892,11 @@
       "fiche": 319,
       "name": "Nistatina + Óxido de Zinco",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Nistatina%20%2B%20%C3%93xido%20de%20Zinco%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Nistatina%20%2B%20%C3%93xido%20de%20Zinco%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -19324,11 +19324,11 @@
       "fiche": 328,
       "name": "Óleo Mineral (Petrolato Líquido)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22%C3%93leo%20Mineral%20(Petrolato%20L%C3%ADquido)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22%C3%93leo%20Mineral%20(Petrolato%20L%C3%ADquido)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -22308,11 +22308,11 @@
       "fiche": 374,
       "name": "Remifentanila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Remifentanila%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Remifentanila%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -22328,11 +22328,11 @@
       "fiche": 375,
       "name": "Retinol (Vitamina A)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Retinol%20(Vitamina%20A)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Retinol%20(Vitamina%20A)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -22610,11 +22610,11 @@
       "fiche": 380,
       "name": "Sais de Reidratação Oral (SRO)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
-          "error": "503 Service Temporarily Unavailable: https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Sais%20de%20Reidrata%C3%A7%C3%A3o%20Oral%20(SRO)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
+          "error": "503 : https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&sort=CITED desc&query=TITLE_ABS%3A%22Sais%20de%20Reidrata%C3%A7%C3%A3o%20Oral%20(SRO)%22%20AND%20(pediatric%20OR%20paediatric%20OR%20child%20OR%20infant%20OR%20adolescent)"
         },
         {
           "source": "openFDA drug label",
@@ -23270,7 +23270,7 @@
       "fiche": 392,
       "name": "Soro Antibotrópico (Pentavalente)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -23306,7 +23306,7 @@
       "fiche": 394,
       "name": "Soro Anticrotálico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -23342,7 +23342,7 @@
       "fiche": 396,
       "name": "Soro Antielapídico (Bivalente)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -23378,7 +23378,7 @@
       "fiche": 398,
       "name": "Soro Antitetânico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -23398,7 +23398,7 @@
       "fiche": 399,
       "name": "Soluções Cristaloides Balanceadas",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -23690,7 +23690,7 @@
       "fiche": 407,
       "name": "Sulfassalazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -23805,7 +23805,7 @@
       "fiche": 409,
       "name": "Zinco (Sulfato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26445,7 +26445,7 @@
       "fiche": 448,
       "name": "Vortioxetina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26745,7 +26745,7 @@
       "fiche": 459,
       "name": "Roflumilaste",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26967,7 +26967,7 @@
       "fiche": 466,
       "name": "Secuquinumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T06:26:01.511Z",
+      "searched_at": "2026-12-18T09:19:23.046Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
