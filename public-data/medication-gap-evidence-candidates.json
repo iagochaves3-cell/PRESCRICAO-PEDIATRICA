@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18T09:19:23.046Z",
+  "updated_at": "2026-12-18T15:18:42.441Z",
   "results": [
     {
       "fiche": 1,
@@ -2938,7 +2938,7 @@
       "fiche": 49,
       "name": "Aztreonam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-11T12:28:59.411Z",
+      "searched_at": "2026-12-18T15:18:42.441Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -3089,7 +3089,7 @@
           "source": "PubMed/NCBI",
           "id": "42988224",
           "title": "The evolution of carbapenem-resistant Klebsiella pneumoniae in Greek intensive care units is driven by local carbapenemase acquisition, nationwide nosocomial spread and emerging resistance to novel antimicrobials.",
-          "published": "2026 Nov 5",
+          "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42988224/"
         },
         {
@@ -3147,6 +3147,20 @@
           "title": "Ceftazidime-avibactam plus aztreonam for recurrent NDM-Producing Klebsiella pneumoniae infection following polymyxin B exposure in an extremely preterm infant: a case report.",
           "published": "2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43140707/"
+        },
+        {
+          "source": "openFDA drug label",
+          "id": "15433c6f-6315-4b1e-beaf-6d2f7f827018",
+          "title": "Cayston / AZTREONAM",
+          "published": "20261208",
+          "route": [],
+          "dosage_and_administration": [
+            "2 DOSAGE AND ADMINISTRATION Administer one dose (one single use vial and one ampule of diluent) 3 times a day for 28 days. ( 2.1 ) Use dose immediately after reconstitution. ( 2.2 ) Administer only with the Altera ® Nebulizer System. Do not administer with any other type of nebulizer. ( 2.3 ) 2.1 Dosing Information The recommended dose of CAYSTON for both adults and pediatric patients 7 years of age and older is one single-use vial (75 mg of aztreonam) reconstituted with 1 mL of sterile diluent administered 3 times a day for a 28-day course (followed by 28 days off CAYSTON therapy). Dosage is not based on weight or adjusted for age. Doses should be taken at least 4 hours apart. CAYSTON is administered by inhalation using an Altera ® Nebulizer System. Patients should use a bronchodilator before administration of CAYSTON. 2.2 Instructions for CAYSTON Reconstitution CAYSTON should be administered immediately after reconstitution. Do not reconstitute CAYSTON until ready to administer a dose. Take one amber glass vial containing CAYSTON and one diluent ampule from the carton. To open the glass vial, carefully remove the blue cap and metal ring and remove the gray rubber stopper. Twist the tip off the diluent ampule and squeeze the liquid into the glass vial. Replace the rubber stopper, then gently swirl the vial until contents have completely dissolved. The empty vial, stopper, and diluent ampule should be disposed of properly upon completion of dosing. 2.3 Instructions for CAYSTON Administration CAYSTON is administered by inhalation using an Altera Nebulizer System. CAYSTON should not be administered with any other nebulizer. CAYSTON should not be mixed with any other drugs in the Altera Nebulizer Handset. CAYSTON is not for intravenous or intramuscular administration. Patients should use a bronchodilator before administration of CAYSTON. Short-acting bronchodilators can be taken between 15 minutes and 4 hours prior to each dose of CAYSTON. Alternatively, long-acting bronchodilators can be taken between 30 minutes and 12 hours prior to administration of CAYSTON. For patients taking multiple inhaled therapies, the recommended order of administration is as follows: bronchodilator, mucolytics, and lastly, CAYSTON. To administer CAYSTON, pour the reconstituted solution into the handset of the nebulizer system. Turn the unit on. Place the mouthpiece of the handset in your mouth and breathe normally only through your mouth. Administration typically takes between 2 and 3 minutes. Further patient instructions on how to administer CAYSTON are provided in the FDA-approved patient labeling. Instructions on testing nebulizer functionality and cleaning the handset are provided in the Instructions for Use included with the nebulizer system."
+          ],
+          "pediatric_use": [
+            "8.4 Pediatric Use Patients 7 years and older were included in clinical trials with CAYSTON. Fifty-five patients under 18 years of age received CAYSTON in placebo-controlled trials. No dose adjustments were made for pediatric patients. Pyrexia was more commonly reported in pediatric patients than in adult patients. Safety and effectiveness in pediatric patients below the age of 7 years have not been established."
+          ],
+          "url": "https://open.fda.gov/apis/drug/label/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -9966,7 +9980,7 @@
       "fiche": 182,
       "name": "Escitalopram",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-11T12:28:59.411Z",
+      "searched_at": "2026-12-18T15:18:42.441Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10130,12 +10144,22 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43008763/"
         },
         {
-          "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42887787,42349740,42716345,43144736,43014332"
+          "source": "openFDA drug label",
+          "id": "865a1529-1ddc-4842-b73b-9ec23f2d0c51",
+          "title": "Escitalopram Oxalate / ESCITALOPRAM",
+          "published": "20261208",
+          "route": [
+            "ORAL"
+          ],
+          "dosage_and_administration": [
+            "2 DOSAGE AND ADMINISTRATION Indication and Population Recommended Dosage MDD in Adults (2.1) Initial: 10 mg once daily Recommended: 10 mg once daily Maximum: 20 mg once daily MDD in Pediatric Patients 12 years and older (2.1) Initial: 10 mg once daily Recommended: 10 mg once daily Maximum: 20 mg once daily GAD in Adults (2.2) Initial: 10 mg once daily Recommended: 10 mg once daily Maximum: 20 mg once daily GAD in Pediatric Patients 7 years and older (2.2) Initial: 10 mg once daily Recommended: 10 mg once daily Maximum: 20 mg once daily No additional benefits were seen at 20 mg once daily. (2.1) Administer once daily, morning or evening, with or without food. (2.3) Elderly patients: recommended dosage is 10 mg once daily. (2.4) Hepatic impairment: recommended dosage is 10 mg once daily. (2.4 , 8.6 ) When discontinuing escitalopram oral solution, reduce dose gradually whenever possible. (2.5) 2.1 Major Depressive Disorder Adults The recommended dosage of escitalopram oral solution in adults is 10 mg once daily. A fixed-dose trial of escitalopram oral solution demonstrated the effectiveness of both 10 mg and 20 mg of escitalopram oral solution, but failed to demonstrate a greater benefit of 20 mg over 10 mg [see Clinical Studies (14.1) ] . Depending on clinical response and tolerability, dosage may be increased to the maximum recommended dosage of 20 mg once daily at an interval of no less than 1 week. Pediatric Patients 12 years of age and older The recommended dosage of escitalopram oral solution in pediatric patients 12 years of age and older is 10 mg once daily. Depending on clinical response and tolerability, dosage may be increased to the maximum recommended dosage of 20 mg once daily at an interval of no less than 3 weeks. 2.2 Generalized Anxiety Disorder Adults The recommended starting dosage of escitalopram oral solution in adults is 10 mg once daily. Depending on clinical response and tolerability, dosage may be increased to the maximum recommended dosage of 20 mg once daily at an interval of no less than 1 week. Pediatric Patients 7 years of age and older The recommended starting dosage of escitalopram oral solution for pediatric patients ages 7 years of age and older is 10 mg once daily. Depending on clinical response and tolerability, dosage may be increased to the maximum recommended dosage of 20 mg once daily at an interval of no less than 2 weeks. 2.3 Administration Information Administer escitalopram oral solution orally once daily, in the morning or evening, with or without food. 2.4 Screen for Bipolar Disorder Prior to Starting Escitalopram Oral Solution Prior to initiating treatment with escitalopram oral solution or another antidepressant, screen patients for a personal family history of bipolar disorder, mania, or hypomania [see Warnings and Precautions (5.5) ] . 2.5 Recommended Dosage for Specific Populations The recommended dosage for most elderly patients and patients with hepatic impairment is 10 mg once daily [see Use in Specific Populations (8.5 , 8.6) ] . The recommended dosage for escitalopram oral solution in adults with a creatinine clearance less than 20 mL/minute has not been determined. No dosage adjustment is necessary for patients with mild or moderate renal impairment [see Use in Specific Populations (8.7) ] . 2.6 Discontinuation of Treatment with Escitalopram Oral Solution Symptoms associated with discontinuation of escitalopram oral solution and other SSRIs and SNRIs have been reported [see Warnings and Precautions (5.3) ] . Patients should be monitored for these symptoms when discontinuing treatment. A gradual reduction in the dose rather than abrupt cessation is recommended whenever possible. If intolerable symptoms occur following a decrease in the dose or upon discontinuation of treatment, then resuming the previously prescribed dose may be considered. Subsequently, the physician may continue decreasing the dose but at a more gradual rate. 2.7 Switching Patients to or from a Monoamine Oxidase Inhibitor (MAOI) Antidepressant At least 14 days should elapse between discontinuation of an MAOI intended to treat psychiatric disorders and initiation of therapy with escitalopram oral solution. Conversely, at least 14 days should be allowed after stopping escitalopram oral solution before starting an MAOI intended to treat psychiatric disorders [see Contraindications (4) ] ."
+          ],
+          "pediatric_use": [],
+          "url": "https://open.fda.gov/apis/drug/label/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "PubMed/NCBI",
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43144736,42887787,42349740,43201873,43205118"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -11660,7 +11684,7 @@
       "fiche": 210,
       "name": "Formoterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-11T12:28:59.411Z",
+      "searched_at": "2026-12-18T15:18:42.441Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11768,7 +11792,7 @@
           "source": "PubMed/NCBI",
           "id": "42704292",
           "title": "Inhaled corticosteroids with short-acting β(2)-agonists as rescue therapy for asthma: a systematic review and meta-analysis of randomized controlled trials.",
-          "published": "2026 Sep 8",
+          "published": "2027 Jan",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42704292/"
         },
         {
@@ -11840,7 +11864,7 @@
           "source": "PubMed/NCBI",
           "id": "43162116",
           "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: Executive Summary and Key Changes. From Population Evidence to Personalized Asthma Care.",
-          "published": "2026 Dec 9",
+          "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43162116/"
         },
         {
@@ -11849,6 +11873,13 @@
           "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: Executive Summary and Key Changes. From Population Evidence to Personalized Asthma Care.",
           "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43166977/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43190282",
+          "title": "Asthma in adults and adolescents: redefining the role of short-acting beta(2) agonists.",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190282/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -21548,7 +21579,7 @@
       "fiche": 368,
       "name": "Propofol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-11T12:28:59.411Z",
+      "searched_at": "2026-12-18T15:18:42.441Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -21795,8 +21826,11 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/42880023/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "PubMed/NCBI",
+          "id": "42828950",
+          "title": "Protocolised analgosedation in mechanically ventilated adult patients: A scoping review.",
+          "published": "2027 Feb",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42828950/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -24710,7 +24744,7 @@
       "fiche": 425,
       "name": "Timolol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-11T12:28:59.411Z",
+      "searched_at": "2026-12-18T15:18:42.441Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -24881,6 +24915,13 @@
           "title": "Correction to \"Population PK and Exposure-Response Analyses of Topical Timolol Maleate Gel in Healthy Volunteers and Infants with Superficial Infantile Hemangioma\".",
           "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43161238/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43189998",
+          "title": "Timolol Ophthalmic Gel Used Topically for Management of Paronychia in an Infant With Noonan Syndrome Treated With a MEK Inhibitor.",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189998/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -25284,7 +25325,7 @@
       "fiche": 433,
       "name": "Tramadol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-11T12:28:59.411Z",
+      "searched_at": "2026-12-18T15:18:42.441Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -25490,6 +25531,34 @@
           "title": "The Existence of Treatment Response Heterogeneity Should Neither Be Dismissed Nor Presumed: Illustration in Multi-Period Crossover Design Trials of Metabolic, Nutritional, Glycemic, and Pharmacologic Interventions.",
           "published": "2027 Jan-Feb",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43150836/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43192709",
+          "title": "Region-Specific Protective Effects of Vitamin C on Tramadol-Induced Brain Histological Changes in Adolescent Male Rats.",
+          "published": "2026 Dec 15",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192709/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43181931",
+          "title": "Secular trends in opioid prescribing at emergency department discharge in a large adult cohort.",
+          "published": "2026 Dec 14",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43181931/"
+        },
+        {
+          "source": "openFDA drug label",
+          "id": "2c4e6900-1d19-f1d7-e063-6394a90a16d5",
+          "title": "Tramadol HCL ER / TRAMADOL HCL ER",
+          "published": "20250122",
+          "route": [
+            "ORAL"
+          ],
+          "dosage_and_administration": [
+            "2.1 Important Dosage and Administration Instructions Tramadol hydrochloride extended-release tablets should be prescribed only by healthcare professionals who are knowledgeable about the use of extended-release/long-acting opioids and how to mitigate the associated risks. Do not use tramadol hydrochloride extended-release tablets concomitantly with other tramadol products [see Warnings and Precautions (5.3), (5.15)]. Do not administer tramadol hydrochloride extended-release tablets at a dose exceeding 300 mg per day. Use the lowest effective dosage for the shortest duration of time consistent with individual patient treatment goals [see Warnings and Precautions (5.5)]. Because the risk of overdose increases as opioid doses increase, reserve titration to higher doses of tramadol hydrochloride extended-release tablets for patients in whom lower doses are insufficiently effective and in whom the expected benefits of using a higher dose opioid clearly outweigh the substantial risks. Initiate the dosing regimen for each patient individually, taking into account the patient's underlying cause and severity of pain, prior analgesic treatment and response, and risk factors for addiction, abuse, and misuse [see Warnings and Precautions (5.1)] Respiratory depression can occur at any time during opioid therapy, especially when initiating and following dosage increases with tramadol hydrochloride extended-release tablets. Consider this risk when selecting an initial dose and when making dose adjustments [see Warnings and Precautions (5.5)]. Instruct patients to swallow tramadol hydrochloride extended-release tablets whole [see Patient Counseling Information (17)], and to take it with liquid. Crushing, chewing, splitting, or dissolving tramadol hydrochloride extended-release tablets will result in uncontrolled delivery of tramadol and can lead to overdose or death [see Warnings and Precautions (5.1)]. Tramadol hydrochloride extended-release tablets may be taken without regard to food, It is recommended that tramadol hydrochloride extended-release tablets be taken in a consistent manner [see Clinical Pharmacology (12.3)]. 2.2 Patient Access to Naloxone for the Emergency Treatment of Opioid Overdose Discuss the availability of naloxone for the emergency treatment of opioid overdose with the patient and caregiver and assess the potential need for access to naloxone, both when initiating and renewing treatment with tramadol hydrochloride extended release tablets [see Warnings and Precautions (5.3), Patient Counseling Information (17)]. Inform patients and caregivers about the various ways to obtain naloxone as permitted by individual state naloxone dispensing and prescribing requirements or guidelines (e.g., by prescription, directly from a pharmacist, or as part of a community-based program). Consider prescribing naloxone, based on the patient's risk factors for overdose, such as concomitant use of CNS depressants, a history of opioid use disorder, or prior opioid overdose. The presence of risk factors for overdose should not prevent the proper management of pain in any given patient [see Warnings and Precautions (5.1, 5.3, 5.7)]. Consider prescribing naloxone if the patient has household members (including children) or other close contacts at risk for accidental ingestion or overdose. 2.3 Initial Dosage Patients Not Currently on a Tramadol Product The initial dose of tramadol hydrochloride extended-release tablets is 100 mg once daily. Patients Currently on Tramadol Immediate-Release (IR) Products Calculate the 24-hour tramadol IR dose and initiate a total daily dose of tramadol hydrochloride extended-release tablets rounded down to the next lower 100 mg increment. The dose may subsequently be individualized according to patient need. Due to limitations in flexibility of dose selection with tramadol hydrochloride extended-release tablets, some patients maintained on tramadol IR products may not be able to convert to tramadol hydrochloride extended-release tablets. Conversion from Other Opioids to Tramadol Hydrochloride Extended-Release Tablets When tramadol hydrochloride extended-release tablets therapy is initiated, discontinue all other opioid analgesics other than those used on an as needed basis for breakthrough pain when appropriate drugs. There are no established conversion ratios for conversion from other opioids to tramadol hydrochloride extended-release tablets defined by clinical trials. Initiate dosing using tramadol hydrochloride extended-release tablets 100 mg once a day. 2.4 Titration and Maintenance of Therapy Individually titrate tramadol hydrochloride extended-release tablets by 100 mg every five days to a dose that provides adequate analgesia and minimizes adverse reactions. The maximum daily dose of tramadol hydrochloride extended-release tablets is 300 mg per day. Continually reevaluate patients receiving tramadol hydrochloride extended-release tablets to assess the maintenance of pain control, signs and symptoms of opioids withdrawal and other adverse reactions, as well as to reassess for the development of addiction, abuse, or misuse [see Warnings and Withdrawal (5.1, 5.18)]. Frequent communication is important among the prescriber, other members of the healthcare team, the patient, and the caregiver/family during periods of changing analgesic requirements, including initial titration. During use of opioid therapy for an extended period of time, periodically reassess the continued need for the use of opioid analgesics. Patients who experience breakthrough pain may require a dosage adjustment of tramadol hydrochloride extended-release tablets, or may need rescue medication with an appropriate dose of an immediate-release analgesic. If the level of pain increases after dosage stabilization, attempt to identify the source of increased pain before increasing the tramadol hydrochloride extended-release tablets dosage. If after increasing the dosage, unacceptable opioid-related adverse reactions are observed (including an increase in pain after dosage increase), consider reducing the dosage [see Warnings and Precautions (5)]. Adjust the dosage to obtain an appropriate balance between management of pain and opioid-related adverse reactions. 2.5 Safe Reduction or Discontinuation OfTramadol Hydrochloride Extended-Release Tablets Do not abruptly discontinue tramadol hydrochloride extended-release tablets in patients who may be physically dependent on opioids. Rapid discontinuation of opioid analgesics in patients who are physically dependent on opioids has resulted in serious withdrawal symptoms, uncontrolled pain, and suicide. Rapid discontinuation has also been associated with attempts to find other sources of opioid analgesics, which may be confused with drug-seeking for abuse. Patients may also attempt to treat their pain or withdrawal symptoms with illicit opioids, such as heroin, and other substances. When a decision has been made to decrease the dose or discontinue therapy in an opioid-dependent patient taking tramadol hydrochloride extended-release tablets, there are a variety of factors that should be considered, including the total daily dose of opioid (including tramadol hydrochloride extended-release tablets) the patient has been taking, the duration of treatment, the type of pain being treated, and the physical and psychological attributes of the patient. It is important to ensure ongoing care of the patient and to agree on an appropriate tapering schedule and follow-up plan so that patient and provider goals and expectations are clear and realistic. When opioid analgesics are being discontinued due to a suspected substance use disorder, evaluate and treat the patient, or refer for evaluation and treatment of the substance use disorder. Treatment should include evidence-based approaches, such as medication assisted treatment of opioid use disorder. Complex patients with co-morbid pain and substance use disorders may benefit from referral to a specialist. There are no standard opioid tapering schedules that are suitable for all patients. Good clinical practice dictates a patient-specific plan to taper the dose of the opioid gradually. For patients on tramadol hydrochloride extended-release tablets who are physically opioid-dependent, initiate the taper by a small enough increment (e.g., no greater than 10% to 25% of the total daily dose) to avoid withdrawal symptoms, and proceed with dose-lowering at an interval of every 2 to 4 weeks. Patients who have been taking opioids for briefer periods of time may tolerate a more rapid taper. It may be necessary to provide the patient with lower dosage strengths to accomplish a successful taper. Reassess the patient frequently to manage pain and withdrawal symptoms, should they emerge. Common withdrawal symptoms include restlessness, lacrimation, rhinorrhea, yawning, perspiration, chills, myalgia, and mydriasis. Other signs and symptoms also may develop, including irritability, anxiety, backache, joint pain, weakness, abdominal cramps, insomnia, nausea, anorexia, vomiting, diarrhea, or increased blood pressure, respiratory rate, or heart rate. If withdrawal symptoms arise, it may be necessary to pause the taper for a period of time or raise the dose of the opioid analgesic to the previous dose, and then proceed with a slower taper. In addition, evaluate patients for any changes in mood, emergence of suicidal thoughts, or use of other substances. When managing patients taking opioid analgesics, particularly those who have been treated for an extended period of time and/or with high doses for chronic pain, ensure that a multimodal approach to pain management, including mental health support (if needed), is in place prior to initiating an opioid analgesic taper. A multimodal approach to pain management may optimize the treatment of chronic pain, as well as assist with the successful tapering of the opioid analgesic [see Warnings and Precautions (5.17), Drug Abuse and Dependence (9.3)]."
+          ],
+          "pediatric_use": [],
+          "url": "https://open.fda.gov/apis/drug/label/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
