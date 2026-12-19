@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18T21:23:50.385Z",
+  "updated_at": "2026-12-19T03:19:04.553Z",
   "results": [
     {
       "fiche": 1,
@@ -27495,7 +27495,7 @@
       "fiche": 484,
       "name": "Azul de Metileno (Cloreto de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-12T00:44:00.268Z",
+      "searched_at": "2026-12-19T03:19:04.553Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
