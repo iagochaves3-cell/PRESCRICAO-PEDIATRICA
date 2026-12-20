@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19T21:18:51.252Z",
+  "updated_at": "2026-12-20T03:20:05.687Z",
   "results": [
     {
       "fiche": 1,
@@ -4342,7 +4342,7 @@
       "fiche": 81,
       "name": "Calcitonina Sintética de Salmão",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -4867,7 +4867,7 @@
       "fiche": 89,
       "name": "Carvão Vegetal Ativado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9653,7 +9653,7 @@
       "fiche": 178,
       "name": "Enzimas Pancreáticas (Pancrelipase)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9770,7 +9770,7 @@
       "fiche": 181,
       "name": "Ertapenem Sódico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -10414,7 +10414,7 @@
       "fiche": 190,
       "name": "Etossuximida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13221,7 +13221,7 @@
       "fiche": 232,
       "name": "Hidróxido Férrico em Sacarose (Sacarato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13917,7 +13917,7 @@
       "fiche": 248,
       "name": "Insulina Asparte",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13933,7 +13933,7 @@
       "fiche": 249,
       "name": "Insulina Degludeca",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T00:47:50.739Z",
+      "searched_at": "2026-12-20T03:20:05.687Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
