@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21T12:25:03.913Z",
+  "updated_at": "2026-12-21T21:18:24.048Z",
   "results": [
     {
       "fiche": 1,
@@ -6153,7 +6153,7 @@
       "fiche": 119,
       "name": "Citrato de Potássio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T18:24:37.323Z",
+      "searched_at": "2026-12-21T21:18:24.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
