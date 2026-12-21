@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21T00:41:29.908Z",
+  "updated_at": "2026-12-21T03:22:00.144Z",
   "results": [
     {
       "fiche": 1,
@@ -3464,7 +3464,7 @@
       "fiche": 59,
       "name": "Beractanto",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3849,7 +3849,7 @@
       "fiche": 70,
       "name": "Brometo de Rocurônio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5595,7 +5595,7 @@
       "fiche": 104,
       "name": "Ceftriaxona Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5611,7 +5611,7 @@
       "fiche": 105,
       "name": "Cefuroxima (Axetila / Sódica)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5777,7 +5777,7 @@
       "fiche": 110,
       "name": "Cetoprofeno (Base / Lisinato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7723,7 +7723,7 @@
       "fiche": 142,
       "name": "Concentrado de Fibrinogênio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7755,7 +7755,7 @@
       "fiche": 144,
       "name": "Cromoglicato Dissódico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12887,7 +12887,7 @@
       "fiche": 225,
       "name": "Heparina Não Fracionada",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13181,7 +13181,7 @@
       "fiche": 230,
       "name": "Hidróxido de Alumínio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13197,7 +13197,7 @@
       "fiche": 231,
       "name": "Hidróxido de Alumínio + Hidróxido de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13284,7 +13284,7 @@
       "fiche": 235,
       "name": "Hidroxocobalamina (Vitamina B12)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -14464,7 +14464,7 @@
       "fiche": 262,
       "name": "L-Ornitina L-Aspartato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -15394,7 +15394,7 @@
       "fiche": 274,
       "name": "Levosimendana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17035,7 +17035,7 @@
       "fiche": 297,
       "name": "Metoprolol (Tartarato / Succinato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17627,7 +17627,7 @@
       "fiche": 305,
       "name": "Misoprostol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17828,6 +17828,13 @@
           "title": "Quantitative Comprehensive Evaluation of Prophylactic Uterotonic Agents for Postpartum Hemorrhage: A Rapid Scoring System for Institutional Drug Selection.",
           "published": "2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43146274/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43188642",
+          "title": "Response: Misoprostol for PPH prevention.",
+          "published": "2026 Dec 14",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188642/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -18401,7 +18408,7 @@
       "fiche": 317,
       "name": "Nimesulida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -19129,7 +19136,7 @@
       "fiche": 333,
       "name": "Oseltamivir",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -19346,8 +19353,11 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43120903/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "PubMed/NCBI",
+          "id": "43183227",
+          "title": "Hospitalizations and Complications in Chinese Pediatric Influenza Outpatients with Baloxavir marboxil or Oseltamivir: A Multicenter, Retrospective, Cohort Study.",
+          "published": "2026 Dec 14",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43183227/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -20106,7 +20116,7 @@
       "fiche": 351,
       "name": "Piridoxina (Vitamina B6)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22745,7 +22755,7 @@
       "fiche": 390,
       "name": "Somatropina (Hormônio do Crescimento)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-14T00:48:25.792Z",
+      "searched_at": "2026-12-21T03:22:00.144Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
