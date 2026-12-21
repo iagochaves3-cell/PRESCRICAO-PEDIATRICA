@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20T21:18:40.554Z",
+  "updated_at": "2026-12-21T00:41:29.908Z",
   "results": [
     {
       "fiche": 1,
       "name": "Acebrofilina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -591,7 +591,7 @@
       "fiche": 15,
       "name": "Ácido Valproico / Valproato de Sódio /",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -670,7 +670,7 @@
       "fiche": 17,
       "name": "Adrenalina (Epinefrina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -1305,7 +1305,7 @@
       "fiche": 25,
       "name": "Alprostadil (Prostaglandina E1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -1668,7 +1668,7 @@
       "fiche": 30,
       "name": "Amilorida + Hidroclorotiazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13787,7 +13787,7 @@
       "fiche": 244,
       "name": "Imunoglobulina Humana Antirrábica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13803,7 +13803,7 @@
       "fiche": 245,
       "name": "Imunoglobulina Humana Antitetânica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -18248,7 +18248,7 @@
       "fiche": 314,
       "name": "Neomicina + Bacitracina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22833,7 +22833,7 @@
       "fiche": 395,
       "name": "Soro Antidiftérico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -23956,7 +23956,7 @@
       "fiche": 422,
       "name": "Tiamina (Vitamina B1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26300,7 +26300,7 @@
       "fiche": 461,
       "name": "Glicopirrônio (Brometo)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-13T21:19:44.381Z",
+      "searched_at": "2026-12-21T00:41:29.908Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
