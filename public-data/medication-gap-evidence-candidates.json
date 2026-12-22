@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22T15:20:30.116Z",
+  "updated_at": "2026-12-22T21:18:43.559Z",
   "results": [
     {
       "fiche": 1,
@@ -1321,7 +1321,7 @@
       "fiche": 26,
       "name": "Alteplase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-22T21:18:43.559Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -1437,11 +1437,7 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "fetch failed"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43208870,43186063,43174385,42782234,41949560"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -16201,7 +16197,7 @@
       "fiche": 288,
       "name": "Meloxicam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-22T21:18:43.559Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16344,10 +16340,6 @@
           "title": "Diagnostic Algorithm and Real-Life Data in Pediatric Patients Suspected of NSAID Hypersensitivity.",
           "published": "2026 Oct 8",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43096657/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -22340,7 +22332,7 @@
       "fiche": 382,
       "name": "Salmeterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T18:26:18.973Z",
+      "searched_at": "2026-12-22T21:18:43.559Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -22464,10 +22456,6 @@
           "title": "Relative Bioavailability of Inhaled Fluticasone Propionate and Salmeterol - is Population Pharmacokinetic Modelling a Relevant Alternative to a Non-Compartmental Approach?",
           "published": "2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41180600/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
