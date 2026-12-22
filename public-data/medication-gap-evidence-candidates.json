@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22T06:26:41.285Z",
+  "updated_at": "2026-12-22T15:20:30.116Z",
   "results": [
     {
       "fiche": 1,
@@ -9364,12 +9364,8 @@
       "fiche": 172,
       "name": "Dropropizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T12:25:03.913Z",
+      "searched_at": "2026-12-22T15:20:30.116Z",
       "candidate_sources": [
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
-        },
         {
           "source": "openFDA drug label",
           "error": "404 Not Found: https://api.fda.gov/drug/label.json?limit=3&search=openfda.generic_name%3A%22Dropropizina%22%20OR%20openfda.brand_name%3A%22Dropropizina%22"
