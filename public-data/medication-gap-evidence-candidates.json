@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22T21:18:43.559Z",
+  "updated_at": "2026-12-23T00:35:27.214Z",
   "results": [
     {
       "fiche": 1,
@@ -3170,7 +3170,7 @@
       "fiche": 51,
       "name": "Bamifilina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3885,7 +3885,7 @@
       "fiche": 72,
       "name": "Brometo de Vecurônio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7608,7 +7608,7 @@
       "fiche": 138,
       "name": "Colecalciferol (Vitamina D3)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11012,7 +11012,7 @@
       "fiche": 203,
       "name": "Flucitosina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12548,7 +12548,7 @@
       "fiche": 220,
       "name": "Gluconato de Cálcio 10%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12580,7 +12580,7 @@
       "fiche": 222,
       "name": "Granisetrona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17525,7 +17525,7 @@
       "fiche": 302,
       "name": "Mikania Glomerata (Guaco)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17914,7 +17914,7 @@
       "fiche": 307,
       "name": "Montelucaste de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-15T21:22:00.700Z",
+      "searched_at": "2026-12-23T00:35:27.214Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
