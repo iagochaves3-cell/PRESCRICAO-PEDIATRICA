@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23T15:19:14.951Z",
+  "updated_at": "2026-12-23T18:21:18.632Z",
   "results": [
     {
       "fiche": 1,
@@ -4547,7 +4547,7 @@
       "fiche": 84,
       "name": "Captopril",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T18:19:04.381Z",
+      "searched_at": "2026-12-23T18:21:18.632Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -4702,8 +4702,20 @@
           "url": "https://open.fda.gov/apis/drug/label/"
         },
         {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "source": "openFDA drug label",
+          "id": "628e7909-04d5-1b1e-e063-6294a90add71",
+          "title": "captopril / CAPTOPRIL",
+          "published": "20261213",
+          "route": [
+            "ORAL"
+          ],
+          "dosage_and_administration": [
+            "DOSAGE AND ADMINISTRATION Captopril tablets should be taken one hour before meals. Dosage must be individualized. Hypertension Initiation of therapy requires consideration of recent antihypertensive drug treatment, the extent of blood pressure elevation, salt restriction, and other clinical circumstances. If possible, discontinue the patient’s previous antihypertensive drug regimen for one week before starting captopril tablets. The initial dose of captopril tablets is 25 mg b.i.d. or t.i.d. If satisfactory reduction of blood pressure has not been achieved after one or two weeks, the dose may be increased to 50 mg b.i.d. or t.i.d. Concomitant sodium restriction may be beneficial when captopril tablets are used alone. The dose of captopril tablets in hypertension usually does not exceed 50 mg t.i.d. Therefore, if the blood pressure has not been satisfactorily controlled after one to two weeks at this dose, (and the patient is not already receiving a diuretic), a modest dose of a thiazide-type diuretic (e.g., hydrochlorothiazide, 25 mg daily), should be added. The diuretic dose may be increased at one- to two-week intervals until its highest usual antihypertensive dose is reached. If captopril tablets are being started in a patient already receiving a diuretic, captopril tablets therapy should be initiated under close medical supervision (see WARNINGS and PRECAUTIONS: Drug Interactions regarding hypotension), with dosage and titration of captopril tablets as noted above. If further blood pressure reduction is required, the dose of captopril tablets may be increased to 100 mg b.i.d. or t.i.d. and then, if necessary, to 150 mg b.i.d. or t.i.d. (while continuing the diuretic). The usual dose range is 25 to 150 mg b.i.d. or t.i.d. A maximum daily dose of 450 mg captopril tablets should not be exceeded. For patients with severe hypertension (e.g., accelerated or malignant hypertension), when temporary discontinuation of current antihypertensive therapy is not practical or desirable, or when prompt titration to more normotensive blood pressure levels is indicated, diuretic should be continued but other current antihypertensive medication stopped and captopril tablets dosage promptly initiated at 25 mg b.i.d. or t.i.d., under close medical supervision. When necessitated by the patient’s clinical condition, the daily dose of captopril tablets may be increased every 24 hours or less under continuous medical supervision until a satisfactory blood pressure response is obtained or the maximum dose of captopril tablets is reached. In this regimen, addition of a more potent diuretic, e.g., furosemide, may also be indicated. Beta-blockers may also be used in conjunction with captopril tablets therapy (see PRECAUTIONS: Drug Interactions), but the effects of the two drugs are less than additive. Heart Failure Initiation of therapy requires consideration of recent diuretic therapy and the possibility of severe salt/volume depletion. In patients with either normal or low blood pressure, who have been vigorously treated with diuretics and who may be hyponatremic and/or hypovolemic, a starting dose of 6.25 or 12.5 mg t.i.d. may minimize the magnitude or duration of the hypotensive effect (see WARNINGS: Hypotension); for these patients, titration to the usual daily dosage can then occur within the next several days. For most patients the usual initial daily dosage is 25 mg t.i.d. After a dose of 50 mg t.i.d. is reached, further increases in dosage should be delayed, where possible, for at least two weeks to determine if a satisfactory response occurs. Most patients studied have had a satisfactory clinical improvement at 50 or 100 mg t.i.d. A maximum daily dose of 450 mg of captopril tablets should not be exceeded. Captopril tablets should generally be used in conjunction with a diuretic and digitalis. Captopril tablets therapy must be initiated under very close medical supervision. Left Ventricular Dysfunction After Myocardial Infarction The recommended dose for long-term use in patients following a myocardial infarction is a target maintenance dose of 50 mg t.i.d. Therapy may be initiated as early as three days following a myocardial infarction. After a single dose of 6.25 mg, captopril tablets therapy should be initiated at 12.5 mg t.i.d. Captopril tablets should then be increased to 25 mg t.i.d. during the next several days and to a target dose of 50 mg t.i.d. over the next several weeks as tolerated (see CLINICAL PHARMACOLOGY). Captopril tablets may be used in patients treated with other post-myocardial infarction therapies, e.g., thrombolytics, aspirin, beta blockers. Diabetic Nephropathy The recommended dose of captopril tablets for long term use to treat diabetic nephropathy is 25 mg t.i.d. Other antihypertensives such as diuretics, beta blockers, centrally acting agents or vasodilators may be used in conjunction with captopril tablets if additional therapy is required to further lower blood pressure. Dosage Adjustment in Renal Impairment Because captopril tablets are excreted primarily by the kidneys, excretion rates are reduced in patients with impaired renal function. These patients will take longer to reach steady-state captopril levels and will reach higher steady-state levels for a given daily dose than patients with normal renal function. Therefore, these patients may respond to smaller or less frequent doses. Accordingly, for patients with significant renal impairment, initial daily dosage of captopril tablets should be reduced, and smaller increments utilized for titration, which should be quite slow (one- to two-week intervals). After the desired therapeutic effect has been achieved, the dose should be slowly back-titrated to determine the minimal effective dose. When concomitant diuretic therapy is required, a loop diuretic (e.g., furosemide), rather than a thiazide diuretic, is preferred in patients with severe renal impairment. (see WARNINGS: Anaphylactoid Reactions During Membrane Exposure and PRECAUTIONS: Hemodialysis)."
+          ],
+          "pediatric_use": [
+            "Pediatric Use Neonates with a History of In Utero Exposure to Captopril Tablets If oliguria or hypotension occurs, direct attention toward support of blood pressure and renal perfusion. Exchange transfusions or dialysis may be required as a means of reversing hypotension and/or substituting for disordered renal function. While captopril may be removed from the adult circulation by hemodialysis, there is inadequate data concerning the effectiveness of hemodialysis for removing it from the circulation of neonates or children. Peritoneal dialysis is not effective for removing captopril; there is no information concerning exchange transfusion for removing captopril from the general circulation. Safety and effectiveness in pediatric patients have not been established. There is limited experience reported in the literature with the use of captopril in the pediatric population; dosage, on a weight basis, was generally reported to be comparable to or less than that used in adults. Infants, especially newborns, may be more susceptible to the adverse hemodynamic effects of captopril. Excessive, prolonged and unpredictable decreases in blood pressure and associated complications, including oliguria and seizures, have been reported. Captopril tablets should be used in pediatric patients only if other measures for controlling blood pressure have not been effective."
+          ],
+          "url": "https://open.fda.gov/apis/drug/label/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -16351,7 +16363,7 @@
       "fiche": 289,
       "name": "Meropenem",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T18:19:04.381Z",
+      "searched_at": "2026-12-23T18:21:18.632Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16527,11 +16539,46 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43020258,43193757,43124263,43124160,43150534"
+          "id": "43202108",
+          "title": "Genomic characterization and clinical outcomes of carbapenem-resistant Pseudomonas aeruginosa at a tertiary children's hospital in Brazil: A retrospective cohort study.",
+          "published": "2027 Feb",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43202108/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43020258",
+          "title": "Pleural empyema and perisplenic abscess caused by Clostridioides difficile in a patient with liver cirrhosis and previous C. difficile colitis: a case report.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43020258/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43220464",
+          "title": "Hypothiocyanite-mediated killing of Pseudomonas aeruginosa is tempered by bacterial glutathione.",
+          "published": "2026 Dec 21",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220464/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43210576",
+          "title": "Congenital anomalous fibrous bands causing ileal entrapment and perforation in a 500-gram extremely preterm neonate: A case report.",
+          "published": "2026 Dec 18",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210576/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43205713",
+          "title": "The Vietnam Nationwide Surveillance of Antimicrobial Susceptibility (VNSAS) Study on Carbapenems and Other Major Antimicrobial Agents against Clinically Important Gram-negative Bacteria (Escherichia coli and Klebsiella pneumoniae) Isolated from Patients with Various Severe Infections in Vietnam: The 1st Study (2019-2020: VNSAS-1) and 2nd Study (2023-2024: VNSAS-2).",
+          "published": "2026 Dec 17",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205713/"
         },
         {
           "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
+          "id": "27572443",
+          "title": "Developmental dynamics of the preterm infant gut microbiota and antibiotic resistome.",
+          "published": "2016-03-07",
+          "doi": "10.1038/nmicrobiol.2016.24",
+          "url": "https://europepmc.org/article/MED/27572443"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -26481,7 +26528,7 @@
       "fiche": 468,
       "name": "Romiplostim",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T18:19:04.381Z",
+      "searched_at": "2026-12-23T18:21:18.632Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -26585,7 +26632,7 @@
           "source": "PubMed/NCBI",
           "id": "42927567",
           "title": "Thrombotic events associated with thrombopoietin receptor agonists in children with immune thrombocytopenia: A safety analysis of clinical studies and FDA pharmacovigilance database.",
-          "published": "2026 Oct 25",
+          "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42927567/"
         },
         {
@@ -26608,10 +26655,6 @@
           "title": "Treatment of Relapsed/Refractory Aplastic Anemia.",
           "published": "2026 Nov",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43022164/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
