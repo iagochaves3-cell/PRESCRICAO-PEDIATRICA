@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23T06:26:42.270Z",
+  "updated_at": "2026-12-23T15:19:14.951Z",
   "results": [
     {
       "fiche": 1,
@@ -4847,7 +4847,7 @@
       "fiche": 88,
       "name": "Carmelose Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T15:18:38.783Z",
+      "searched_at": "2026-12-23T15:19:14.951Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -14093,7 +14093,7 @@
       "fiche": 256,
       "name": "Isavuconazol (Sulfato de Isavuconazônio)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T15:18:38.783Z",
+      "searched_at": "2026-12-23T15:19:14.951Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
