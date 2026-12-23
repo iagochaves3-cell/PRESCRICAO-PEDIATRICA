@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23T00:35:27.214Z",
+  "updated_at": "2026-12-23T06:26:42.270Z",
   "results": [
     {
       "fiche": 1,
@@ -6030,7 +6030,7 @@
       "fiche": 116,
       "name": "Ciproeptadina + Cobamamida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T06:24:57.502Z",
+      "searched_at": "2026-12-23T06:26:42.270Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7687,7 +7687,7 @@
       "fiche": 140,
       "name": "Colistimetato de Sódio (Colistina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T06:24:57.502Z",
+      "searched_at": "2026-12-23T06:26:42.270Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -18731,7 +18731,7 @@
       "fiche": 324,
       "name": "Noradrenalina (Norepinefrina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T06:24:57.502Z",
+      "searched_at": "2026-12-23T06:26:42.270Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26127,7 +26127,7 @@
       "fiche": 455,
       "name": "Tezepelumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T06:24:57.502Z",
+      "searched_at": "2026-12-23T06:26:42.270Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27392,7 +27392,7 @@
       "fiche": 493,
       "name": "Epoetina Alfa (Eritropoietina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-16T06:24:57.502Z",
+      "searched_at": "2026-12-23T06:26:42.270Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
