@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23T18:21:18.632Z",
+  "updated_at": "2026-12-24T18:20:14.769Z",
   "results": [
     {
       "fiche": 1,
@@ -5587,7 +5587,7 @@
       "fiche": 103,
       "name": "Ceftolozana + Tazobactam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T18:18:45.882Z",
+      "searched_at": "2026-12-24T18:20:14.769Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -6026,7 +6026,7 @@
       "fiche": 115,
       "name": "Cinchocaína + Policresuleno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T18:18:45.882Z",
+      "searched_at": "2026-12-24T18:20:14.769Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9637,7 +9637,7 @@
       "fiche": 177,
       "name": "Enoxaparina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-17T18:18:45.882Z",
+      "searched_at": "2026-12-24T18:20:14.769Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
