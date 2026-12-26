@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26T06:24:40.063Z",
+  "updated_at": "2026-12-26T12:21:41.157Z",
   "results": [
     {
       "fiche": 1,
@@ -283,7 +283,7 @@
       "fiche": 7,
       "name": "Ácido Ascórbico (Vitamina C)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3297,7 +3297,7 @@
       "fiche": 54,
       "name": "Benzilpenicilina Benzatina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3313,7 +3313,7 @@
       "fiche": 55,
       "name": "Benzilpenicilina Potássica (Cristalina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -4210,7 +4210,7 @@
       "fiche": 79,
       "name": "Cafeína (Citrato de Cafeína)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5390,7 +5390,7 @@
       "fiche": 96,
       "name": "Cefazolina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7742,7 +7742,7 @@
       "fiche": 141,
       "name": "Complexo Protrombínico Concentrado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -8500,7 +8500,7 @@
       "fiche": 157,
       "name": "Dexpantenol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11701,7 +11701,7 @@
       "fiche": 211,
       "name": "Fosfomicina Trometamol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12292,7 +12292,7 @@
       "fiche": 217,
       "name": "Glicerina (Glicerol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -14341,7 +14341,7 @@
       "fiche": 259,
       "name": "Isossorbida (Dinitrato / Mononitrato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -15677,7 +15677,7 @@
       "fiche": 279,
       "name": "Lítio (Carbonato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -18593,7 +18593,7 @@
       "fiche": 319,
       "name": "Nistatina + Óxido de Zinco",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -19017,7 +19017,7 @@
       "fiche": 328,
       "name": "Óleo Mineral (Petrolato Líquido)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -21961,7 +21961,7 @@
       "fiche": 374,
       "name": "Remifentanila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -21977,7 +21977,7 @@
       "fiche": 375,
       "name": "Retinol (Vitamina A)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22247,7 +22247,7 @@
       "fiche": 380,
       "name": "Sais de Reidratação Oral (SRO)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22897,7 +22897,7 @@
       "fiche": 392,
       "name": "Soro Antibotrópico (Pentavalente)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22929,7 +22929,7 @@
       "fiche": 394,
       "name": "Soro Anticrotálico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22961,7 +22961,7 @@
       "fiche": 396,
       "name": "Soro Antielapídico (Bivalente)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22993,7 +22993,7 @@
       "fiche": 398,
       "name": "Soro Antitetânico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -23009,7 +23009,7 @@
       "fiche": 399,
       "name": "Soluções Cristaloides Balanceadas",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -23293,7 +23293,7 @@
       "fiche": 407,
       "name": "Sulfassalazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26050,7 +26050,7 @@
       "fiche": 448,
       "name": "Vortioxetina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26326,7 +26326,7 @@
       "fiche": 459,
       "name": "Roflumilaste",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26536,7 +26536,7 @@
       "fiche": 466,
       "name": "Secuquinumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-19T12:20:33.411Z",
+      "searched_at": "2026-12-26T12:21:41.157Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
