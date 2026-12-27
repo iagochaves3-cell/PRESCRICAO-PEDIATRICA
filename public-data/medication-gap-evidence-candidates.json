@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27T03:21:23.272Z",
+  "updated_at": "2026-12-27T12:22:04.578Z",
   "results": [
     {
       "fiche": 1,
@@ -6809,7 +6809,7 @@
       "fiche": 126,
       "name": "Clonazepam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T12:20:44.397Z",
+      "searched_at": "2026-12-27T12:22:04.578Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9538,7 +9538,7 @@
       "fiche": 176,
       "name": "Enalapril",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T12:20:44.397Z",
+      "searched_at": "2026-12-27T12:22:04.578Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10048,7 +10048,7 @@
       "fiche": 183,
       "name": "Escopolamina (Butilbrometo de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T12:20:44.397Z",
+      "searched_at": "2026-12-27T12:22:04.578Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11075,7 +11075,7 @@
       "fiche": 202,
       "name": "Fitomenadiona (Vitamina K1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T12:20:44.397Z",
+      "searched_at": "2026-12-27T12:22:04.578Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13622,7 +13622,7 @@
       "fiche": 239,
       "name": "Iloprosta",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T12:20:44.397Z",
+      "searched_at": "2026-12-27T12:22:04.578Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -23444,7 +23444,7 @@
       "fiche": 409,
       "name": "Zinco (Sulfato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T12:20:44.397Z",
+      "searched_at": "2026-12-27T12:22:04.578Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
