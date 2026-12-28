@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28T00:38:40.763Z",
+  "updated_at": "2026-12-28T03:22:57.608Z",
   "results": [
     {
       "fiche": 1,
       "name": "Acebrofilina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -591,7 +591,7 @@
       "fiche": 15,
       "name": "Ácido Valproico / Valproato de Sódio /",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -670,7 +670,7 @@
       "fiche": 17,
       "name": "Adrenalina (Epinefrina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -1312,7 +1312,7 @@
       "fiche": 25,
       "name": "Alprostadil (Prostaglandina E1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -1671,7 +1671,7 @@
       "fiche": 30,
       "name": "Amilorida + Hidroclorotiazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3467,7 +3467,7 @@
       "fiche": 59,
       "name": "Beractanto",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3852,7 +3852,7 @@
       "fiche": 70,
       "name": "Brometo de Rocurônio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5630,7 +5630,7 @@
       "fiche": 104,
       "name": "Ceftriaxona Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5646,7 +5646,7 @@
       "fiche": 105,
       "name": "Cefuroxima (Axetila / Sódica)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5812,7 +5812,7 @@
       "fiche": 110,
       "name": "Cetoprofeno (Base / Lisinato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7787,7 +7787,7 @@
       "fiche": 142,
       "name": "Concentrado de Fibrinogênio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7819,7 +7819,7 @@
       "fiche": 144,
       "name": "Cromoglicato Dissódico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12984,7 +12984,7 @@
       "fiche": 225,
       "name": "Heparina Não Fracionada",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13278,7 +13278,7 @@
       "fiche": 230,
       "name": "Hidróxido de Alumínio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13294,7 +13294,7 @@
       "fiche": 231,
       "name": "Hidróxido de Alumínio + Hidróxido de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13381,7 +13381,7 @@
       "fiche": 235,
       "name": "Hidroxocobalamina (Vitamina B12)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13884,7 +13884,7 @@
       "fiche": 244,
       "name": "Imunoglobulina Humana Antirrábica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13900,7 +13900,7 @@
       "fiche": 245,
       "name": "Imunoglobulina Humana Antitetânica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -14561,7 +14561,7 @@
       "fiche": 262,
       "name": "L-Ornitina L-Aspartato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -15498,7 +15498,7 @@
       "fiche": 274,
       "name": "Levosimendana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17170,7 +17170,7 @@
       "fiche": 297,
       "name": "Metoprolol (Tartarato / Succinato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17762,7 +17762,7 @@
       "fiche": 305,
       "name": "Misoprostol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -18390,7 +18390,7 @@
       "fiche": 314,
       "name": "Neomicina + Bacitracina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -18543,7 +18543,7 @@
       "fiche": 317,
       "name": "Nimesulida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -19271,7 +19271,7 @@
       "fiche": 333,
       "name": "Oseltamivir",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -19493,6 +19493,20 @@
           "title": "Hospitalizations and Complications in Chinese Pediatric Influenza Outpatients with Baloxavir marboxil or Oseltamivir: A Multicenter, Retrospective, Cohort Study.",
           "published": "2026 Dec 14",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43183227/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42520824",
+          "title": "Baloxavir marboxil, favipiravir, or oseltamivir in patients with non-severe symptomatic seasonal influenza (AD ASTRA): a phase 2, open-label, adaptive, randomised controlled trial.",
+          "published": "2027 Jan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42520824/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43242110",
+          "title": "Baloxavir Treatment of Children With Influenza, Hospitalization Risk, and Key Issues.",
+          "published": "2026 Dec 26",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242110/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -20251,7 +20265,7 @@
       "fiche": 351,
       "name": "Piridoxina (Vitamina B6)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22901,7 +22915,7 @@
       "fiche": 390,
       "name": "Somatropina (Hormônio do Crescimento)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T03:22:00.144Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22989,7 +23003,7 @@
       "fiche": 395,
       "name": "Soro Antidiftérico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -24112,7 +24126,7 @@
       "fiche": 422,
       "name": "Tiamina (Vitamina B1)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26473,7 +26487,7 @@
       "fiche": 461,
       "name": "Glicopirrônio (Brometo)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T00:41:29.908Z",
+      "searched_at": "2026-12-28T03:22:57.608Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
