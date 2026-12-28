@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28T03:22:57.608Z",
+  "updated_at": "2026-12-28T15:18:47.000Z",
   "results": [
     {
       "fiche": 1,
@@ -11893,7 +11893,7 @@
       "fiche": 214,
       "name": "Galsulfase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T12:25:03.913Z",
+      "searched_at": "2026-12-28T15:18:47.000Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11999,14 +11999,6 @@
           "title": "Implementation of therapeutic guidelines for mucopolysaccharidosis IVA and VI in public health institutions in Brazil: real-world challenges and opportunities.",
           "published": "2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43121644/"
-        },
-        {
-          "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42959617,43121644,40079783,40381595,39190731"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -17265,7 +17257,7 @@
       "fiche": 300,
       "name": "Miconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-21T12:25:03.913Z",
+      "searched_at": "2026-12-28T15:18:47.000Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17355,10 +17347,6 @@
           "title": "[Miconazol nitrate, a new broad spectrum antimycotic for local therapy in dermatomycoses. 3. Clinical results].",
           "published": "1973 Mar",
           "url": "https://pubmed.ncbi.nlm.nih.gov/4576159/"
-        },
-        {
-          "source": "Europe PMC",
-          "error": "The operation was aborted due to timeout"
         }
       ],
       "operational_status": "NOT_PROMOTED",
