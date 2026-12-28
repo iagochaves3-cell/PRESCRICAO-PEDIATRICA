@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27T12:22:04.578Z",
+  "updated_at": "2026-12-28T00:38:40.763Z",
   "results": [
     {
       "fiche": 1,
@@ -20063,7 +20063,7 @@
       "fiche": 347,
       "name": "Pimecrolimo",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T21:18:40.554Z",
+      "searched_at": "2026-12-28T00:38:40.763Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -24096,7 +24096,7 @@
       "fiche": 421,
       "name": "Tiamazol (Metimazol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T21:18:40.554Z",
+      "searched_at": "2026-12-28T00:38:40.763Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -24806,7 +24806,7 @@
       "fiche": 431,
       "name": "Tocoferol (Vitamina E)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-20T21:18:40.554Z",
+      "searched_at": "2026-12-28T00:38:40.763Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
