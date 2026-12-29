@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28T21:18:32.074Z",
+  "updated_at": "2026-12-29T00:42:31.899Z",
   "results": [
     {
       "fiche": 1,
@@ -299,7 +299,7 @@
       "fiche": 8,
       "name": "Ácido Fólico (Vitamina B9)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -315,7 +315,7 @@
       "fiche": 9,
       "name": "Ácido Folínico (Folinato de Cálcio)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -2026,7 +2026,7 @@
       "fiche": 36,
       "name": "Amoxicilina + Clavulanato de Potássio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3653,7 +3653,7 @@
       "fiche": 63,
       "name": "Bimatoprosta",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3939,7 +3939,7 @@
       "fiche": 74,
       "name": "Bromoprida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5444,7 +5444,7 @@
       "fiche": 98,
       "name": "Cefotaxima Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7803,7 +7803,7 @@
       "fiche": 143,
       "name": "Crioprecipitado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -19104,7 +19104,7 @@
       "fiche": 330,
       "name": "Omalizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -20002,7 +20002,7 @@
       "fiche": 344,
       "name": "Petidina (Meperidina)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -20018,7 +20018,7 @@
       "fiche": 345,
       "name": "Picossulfato de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -20346,7 +20346,7 @@
       "fiche": 353,
       "name": "Pirvínio (Pamoato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -20448,7 +20448,7 @@
       "fiche": 357,
       "name": "Polimixina B + Neomicina + Fluocinolona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -21212,7 +21212,7 @@
       "fiche": 367,
       "name": "Propiltiouracila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22855,7 +22855,7 @@
       "fiche": 387,
       "name": "Simeticona (Dimeticona)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22887,7 +22887,7 @@
       "fiche": 389,
       "name": "Solução de Ringer com Lactato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22959,7 +22959,7 @@
       "fiche": 393,
       "name": "Soro Antibotulínico AB Bivalente",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -25160,7 +25160,7 @@
       "fiche": 434,
       "name": "Triancinolona Acetonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -25620,7 +25620,7 @@
       "fiche": 440,
       "name": "Varfarina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26352,7 +26352,7 @@
       "fiche": 458,
       "name": "Benralizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26788,7 +26788,7 @@
       "fiche": 469,
       "name": "Eltrombopague",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26868,7 +26868,7 @@
       "fiche": 474,
       "name": "Nirsevimabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26987,7 +26987,7 @@
       "fiche": 479,
       "name": "Micofenolato de Mofetila / Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27003,7 +27003,7 @@
       "fiche": 480,
       "name": "Metotrexato (Uso Imunossupressor)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27549,7 +27549,7 @@
       "fiche": 492,
       "name": "Imunoglobulina Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T00:34:40.476Z",
+      "searched_at": "2026-12-29T00:42:31.899Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
