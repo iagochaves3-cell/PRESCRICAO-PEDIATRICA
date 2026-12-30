@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-29T18:21:44.122Z",
+  "updated_at": "2026-12-30T00:35:31.486Z",
   "results": [
     {
       "fiche": 1,
@@ -1328,7 +1328,7 @@
       "fiche": 26,
       "name": "Alteplase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T21:18:43.559Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -1444,7 +1444,54 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43208870,43186063,43174385,42782234,41949560"
+          "id": "43208870",
+          "title": "Safety of Intravenous Alteplase in Children 29 Days to 6 Years of Age With Acute Ischemic Stroke.",
+          "published": "2026 Dec 18",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208870/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43186063",
+          "title": "Management of Acute Ischemic Stroke: A Clinical Primer.",
+          "published": "2026 Dec 15",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186063/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43174385",
+          "title": "Single-Access Trans-Filter Endovascular Therapy for Pulmonary Embolism and Deep Vein Thrombosis in a Preschool Child with Inherited Thrombophilia: A Pediatric Interventional Radiology Technical Innovation.",
+          "published": "2026 Nov 26",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43174385/"
+        },
+        {
+          "source": "openFDA drug label",
+          "id": "31226358-1ac5-4a47-a57a-57f3059c5854",
+          "title": "Cathflo Activase / ALTEPLASE",
+          "published": "20261221",
+          "route": [
+            "INTRAVENOUS"
+          ],
+          "dosage_and_administration": [
+            "DOSAGE AND ADMINISTRATION Cathflo ® Activase ® (Alteplase) is for instillation into the dysfunctional catheter at a concentration of 1 mg/mL. • Patients weighing ≥30 kg: 2 mg in 2 mL • Patients weighing <30 kg: 110% of the internal lumen volume of the catheter, not to exceed 2 mg in 2 mL If catheter function is not restored at 120 minutes after 1 dose of Cathflo Activase, a second dose may be instilled (see Instructions for Administration ). There is no efficacy or safety information on dosing in excess of 2 mg per dose for this indication. Studies have not been performed with administration of total doses greater than 4 mg (two 2‑mg doses). Instructions for Administration Preparation of Solution Reconstitute Cathflo Activase to a final concentration of 1 mg/mL: Aseptically withdraw 2.2 mL of Sterile Water for Injection, USP (diluent is not provided). Do not use Bacteriostatic Water for Injection. Inject the 2.2 mL of Sterile Water for Injection, USP, into the Cathflo Activase vial, directing the diluent stream into the powder. Slight foaming is not unusual; let the vial stand undisturbed to allow large bubbles to dissipate. Mix by gently swirling until the contents are completely dissolved. Complete dissolution should occur within 3 minutes. DO NOT SHAKE. The reconstituted preparation results in a colorless to pale yellow transparent solution containing 1 mg/mL Cathflo Activase at a pH of approximately 7.3. Cathflo Activase contains no antibacterial preservatives and should be reconstituted immediately before use. The solution may be used for intracatheter instillation within 8 hours following reconstitution when stored at 2–30°C (36–86°F). No other medication should be added to solutions containing Cathflo Activase. Instillation of Solution into the Catheter Inspect the product prior to administration for foreign matter and discoloration. Withdraw 2 mL (2 mg) of solution from the reconstituted vial. Instill the appropriate dose of Cathflo Activase (see DOSAGE AND ADMINISTRATION ) into the occluded catheter. After 30 minutes of dwell time, assess catheter function by attempting to aspirate blood. If the catheter is functional, go to Step 7. If the catheter is not functional, go to Step 5. After 120 minutes of dwell time, assess catheter function by attempting to aspirate blood and catheter contents. If the catheter is functional, go to Step 7. If the catheter is not functional, go to Step 6. If catheter function is not restored after one dose of Cathflo Activase, a second dose of equal amount may be instilled. Repeat the procedure beginning with Step 1 under Preparation of Solution. If catheter function has been restored, aspirate 4–5 mL of blood in patients ≥10 kg or 3 mL in patients <10 kg to remove Cathflo Activase and residual clot, and gently irrigate the catheter with 0.9% Sodium Chloride Injection, USP. Any unused solution should be discarded . Stability and Storage Store lyophilized Cathflo Activase at refrigerated temperature (2–8°C/36–46°F). Do not use beyond the expiration date on the vial. Protect the lyophilized material during extended storage from excessive exposure to light."
+          ],
+          "pediatric_use": [
+            "Pediatric Use A total of 432 subjects under age 17 have received Cathflo Activase in the three trials. Rates of serious adverse events were similar in the pediatric and adult patients, as were the rates of catheter function restoration."
+          ],
+          "url": "https://open.fda.gov/apis/drug/label/"
+        },
+        {
+          "source": "openFDA drug label",
+          "id": "99dd4a00-baae-44eb-addb-71329dd4242f",
+          "title": "Activase / ALTEPLASE",
+          "published": "20261109",
+          "route": [],
+          "dosage_and_administration": [
+            "2 DOSAGE AND ADMINISTRATION Acute Ischemic Stroke : The recommended dose is 0.9 mg/kg (not to exceed 90 mg total dose) infused intravenously over 60 minutes with 10% of the total dose administered as an initial bolus over 1 minute. ( 2.1 ) Acute Myocardial Infarction : The recommended total dose is based on patient weight, not to exceed 100 mg. ( 2.2 ) Acute Massive Pulmonary Embolism : The recommended dose is 100 mg administered by IV infusion over 2 hours. ( 2.3 ) Do not add other medications to infusions containing Activase. ( 2.5 ) 2.1 Acute Ischemic Stroke Administer Activase as soon as possible but within 3 hours after onset of symptoms. The recommended dose is 0.9 mg/kg (not to exceed 90 mg total dose), with 10% of the total dose administered as an initial intravenous bolus over 1 minute and the remainder infused over 60 minutes. During and following Activase administration for the treatment of acute ischemic stroke, frequently monitor and control blood pressure. In patients without recent use of oral anticoagulants or heparin, Activase treatment can be initiated prior to the availability of coagulation study results. Discontinue Activase if the pretreatment International Normalized Ratio (INR) is greater than 1.7 or the activated partial thromboplastin time (aPTT) is elevated [see Contraindications (4.1) ] . 2.2 Acute Myocardial Infarction Administer Activase as soon as possible after the onset of symptoms. The recommended total doses for acute myocardial infarction (AMI) is based on patient weight, not to exceed 100 mg, regardless of the selected administration regimen (accelerated or 3 hour, described below). There are two Activase dose regimens (accelerated and 3-hour) for use in the management of AMI; there are no controlled studies to compare clinical outcomes with these regimens [see Clinical Studies (14.2) ]. Accelerated Infusion The recommended accelerated infusion dose consists of an IV bolus [see Dosage and Administration (2.4 , 2.5) ] followed by an IV infusion as set forth in Table 1 . Table 1 Accelerated Infusion Weight-Based Doses for Patients with AMI Patient weight Intravenous Bolus First 30 min Next 60 min > 67 kg 15 mg 50 mg 35 mg ≤ 67 kg 15 mg 0.75 mg/kg 0.50 mg/kg The safety and efficacy of accelerated infusion of Activase have only been investigated with concomitant administration of heparin and aspirin [see Clinical Studies (14.2) ] . 3-Hour Infusion For patients weighing ≥ 65 kg, the recommended dose is 100 mg administered as 60 mg in the first hour (6-10 mg administered as a bolus), 20 mg over the second hour, and 20 mg over the third hour. For smaller patients (< 65 kg), a dose of 1.25 mg/kg administered over 3 hours may be used. Weight-based doses are shown in Table 2 . Table 2 3-hour Infusion Weight-Based Doses for Patients with AMI Patient weight Bolus Rest of 1st hour 2nd hour 3rd hour ≥ 65 kg 6-10 mg 50-54 mg 20 mg 20 mg < 65 kg 0.075 mg/kg 0.675 mg/kg 0.25 mg/kg 0.25 mg/kg 2.3 Pulmonary Embolism (PE) The recommended dose is 100 mg administered by IV infusion over 2 hours. Institute parenteral anticoagulation near the end of or immediately following the Activase infusion when the partial thromboplastin time or thrombin time returns to twice normal or less. 2.4 Activase 50 mg Reconstitution and Administration Instructions Activase is for intravenous administration only. Do not add any other medication to infusion solutions containing Activase. Extravasation of Activase infusion can cause ecchymosis or inflammation. If extravasation occurs, terminate the infusion at that intravenous site and apply local therapy. Use within 8 hours following reconstitution (when stored at 2–30°C). Activase contains no antibacterial preservatives. Activase 50 mg Reconstitution Notes Use only the accompanying Sterile Water for Injection (SWFI), USP without preservatives. Do not use Bacteriostatic Water for Injection, USP. Reconstitute using aseptic technique. Slight foaming is not unusual; let stand undisturbed for several minutes to allow large bubbles to dissipate. Inspect parenteral drug products for particulate matter and discoloration prior to administration whenever solution and container permit. Activase may be administered as reconstituted at 1 mg/mL or further diluted immediately before administration in an equal volume of 0.9% Sodium Chloride Injection, USP, or 5% Dextrose Injection, USP, to yield a concentration of 0.5 mg/mL, using either polyvinyl chloride bags or glass vials. Avoid excessive agitation during dilution; mix by gently swirling and/or slow inversion. Activase 50 mg Reconstitution Instructions DO NOT USE IF VACUUM IS NOT PRESENT. Using a large bore needle (e.g., 18 gauge) and a syringe, reconstitute by adding the contents of the accompanying 50 mL vial of SWFI to the 50 mg vial of Activase, directing the SWFI stream into the lyophilized cake. Activase 50 mg Preparation of Bolus Dose Prepare the bolus dose in one of the following ways: Remove the appropriate volume from the vial of reconstituted (1 mg/mL) Activase using a syringe and needle. The syringe should not be primed with air and the needle should be inserted into the Activase vial stopper. Remove the appropriate volume from a port (second injection site) on the infusion line after the infusion set is primed. Program an infusion pump to deliver the appropriate volume as a bolus at the initiation of the infusion. Activase 50 mg Administration Following bolus dose, if indicated [see Dosage and Administration (2.1 , 2.2) ]: Administer using either a polyvinyl chloride bag or glass vial and infusion set. 2.5 Activase 100 mg Instructions for Use See the enclosed Instructions for Use for Activase 100 mg enclosed in the carton for reconstitution and administration instructions. Alternative Dilution Instructions Activase may be administered as reconstituted at 1 mg/mL or further diluted immediately before administration in an equal volume of 0.9% Sodium Chloride Injection, USP, or 5% Dextrose Injection, USP, to yield a concentration of 0.5 mg/mL, using either polyvinyl chloride bags or glass vials."
+          ],
+          "pediatric_use": [
+            "8.4 Pediatric Use Safety and effectiveness of Activase in pediatric patients have not been established."
+          ],
+          "url": "https://open.fda.gov/apis/drug/label/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -3177,7 +3224,7 @@
       "fiche": 51,
       "name": "Bamifilina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -3892,7 +3939,7 @@
       "fiche": 72,
       "name": "Brometo de Vecurônio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7676,7 +7723,7 @@
       "fiche": 138,
       "name": "Colecalciferol (Vitamina D3)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11095,7 +11142,7 @@
       "fiche": 203,
       "name": "Flucitosina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12637,7 +12684,7 @@
       "fiche": 220,
       "name": "Gluconato de Cálcio 10%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12669,7 +12716,7 @@
       "fiche": 222,
       "name": "Granisetrona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -16293,7 +16340,7 @@
       "fiche": 288,
       "name": "Meloxicam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T21:18:43.559Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17652,7 +17699,7 @@
       "fiche": 302,
       "name": "Mikania Glomerata (Guaco)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -18041,7 +18088,7 @@
       "fiche": 307,
       "name": "Montelucaste de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-23T00:35:27.214Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -22488,7 +22535,7 @@
       "fiche": 382,
       "name": "Salmeterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-22T21:18:43.559Z",
+      "searched_at": "2026-12-30T00:35:31.486Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -22612,6 +22659,22 @@
           "title": "Relative Bioavailability of Inhaled Fluticasone Propionate and Salmeterol - is Population Pharmacokinetic Modelling a Relevant Alternative to a Non-Compartmental Approach?",
           "published": "2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41180600/"
+        },
+        {
+          "source": "openFDA drug label",
+          "id": "8c87fa3f-f088-41cd-971a-c1bbad1a7efd",
+          "title": "fluticasone propionate and salmeterol / FLUTICASONE PROPIONATE AND SALMETEROL",
+          "published": "20261218",
+          "route": [
+            "RESPIRATORY (INHALATION)"
+          ],
+          "dosage_and_administration": [
+            "2 DOSAGE AND ADMINISTRATION Fluticasone propionate and salmeterol inhalation powder should be administered as 1 inhalation twice daily by the orally inhaled route only. After inhalation, the patient should rinse his/her mouth with water without swallowing to help reduce the risk of oropharyngeal candidiasis. More frequent administration or a greater number of inhalations (more than 1 inhalation twice daily) of the prescribed strength of fluticasone propionate and salmeterol inhalation powder is not recommended as some patients are more likely to experience adverse effects with higher doses of salmeterol. Patients using fluticasone propionate and salmeterol inhalation powder should not use additional LABA for any reason [see Warnings and Precautions ( 5.3 , 5.12 )] . • For oral inhalation only. ( 2 ) • Treatment of Asthma in Patients Aged 12 Years and Older: 1 inhalation of fluticasone propionate and salmeterol inhalation powder 100 mcg/50 mcg, fluticasone propionate and salmeterol inhalation powder 250 mcg/50 mcg, or fluticasone propionate and salmeterol inhalation powder 500 mcg/50 mcg twice daily. Starting dosage is based on asthma severity. ( 2.1 ) • Treatment of Asthma in Patients Aged 4 to 11 Years: 1 inhalation of fluticasone propionate and salmeterol inhalation powder 100 mcg/50 mcg twice daily. ( 2.1 ) • Maintenance Treatment of COPD: 1 inhalation of fluticasone propionate and salmeterol inhalation powder 250 mcg/50 mcg twice daily. ( 2.2 ) 2.1 Asthma If asthma symptoms arise in the period between doses, an inhaled, short-acting beta 2 -agonist should be taken for immediate relief. Adult and Adolescent Patients Aged 12 Years and Older For patients aged 12 years and older, the dosage is 1 inhalation twice daily, approximately 12 hours apart. When choosing the starting dosage strength of fluticasone propionate and salmeterol inhalation powder, consider the patients’ disease severity, based on their previous asthma therapy, including the ICS dosage, as well as the patients’ current control of asthma symptoms and risk of future exacerbation. The maximum recommended dosage is fluticasone propionate and salmeterol inhalation powder 500 mcg/50 mcg twice daily. Improvement in asthma control following inhaled administration of fluticasone propionate and salmeterol inhalation powder can occur within 30 minutes of beginning treatment, although maximum benefit may not be achieved for 1 week or longer after starting treatment. Individual patients will experience a variable time to onset and degree of symptom relief. For patients who do not respond adequately to the starting dosage after 2 weeks of therapy, replacing the current strength of fluticasone propionate and salmeterol inhalation powder with a higher strength may provide additional improvement in asthma control. If a previously effective dosage regimen fails to provide adequate improvement in asthma control, the therapeutic regimen should be reevaluated and additional therapeutic options (e.g., replacing the current strength of fluticasone propionate and salmeterol inhalation powder with a higher strength, adding additional ICS, initiating oral corticosteroids) should be considered. Pediatric Patients Aged 4 to 11 Years For patients with asthma aged 4 to 11 years who are not controlled on an ICS, the dosage is 1 inhalation of fluticasone propionate and salmeterol inhalation powder 100 mcg/50 mcg twice daily, approximately 12 hours apart. 2.2 Chronic Obstructive Pulmonary Disease The recommended dosage for patients with COPD is 1 inhalation of fluticasone propionate and salmeterol inhalation powder 250 mcg/50 mcg twice daily, approximately 12 hours apart. If shortness of breath occurs in the period between doses, an inhaled, short-acting beta 2 -agonist should be taken for immediate relief."
+          ],
+          "pediatric_use": [
+            "8.4 Pediatric Use Use of fluticasone propionate and salmeterol inhalation powder 100 mcg/50 mcg in patients aged 4 to 11 years is supported by extrapolation of efficacy data from older subjects and by safety and efficacy data from a trial of fluticasone propionate and salmeterol inhalation powder 100 mcg/50 mcg in children with asthma aged 4 to 11 years [see Adverse Reactions ( 6.1 ), Clinical Pharmacology ( 12.3 ), Clinical Studies ( 14.1 )] . The safety and effectiveness of fluticasone propionate and salmeterol inhalation powder in children with asthma younger than 4 years have not been established. ICS, including fluticasone propionate, a component of fluticasone propionate and salmeterol inhalation powder, may cause a reduction in growth velocity in children and adolescents [see Warnings and Precautions ( 5.14 )] . The growth of pediatric patients receiving orally inhaled corticosteroids, including fluticasone propionate and salmeterol inhalation powder, should be monitored. A 52-week placebo-controlled trial to assess the potential growth effects of fluticasone propionate inhalation powder (FLOVENT ROTADISK) at 50 and 100 mcg twice daily was conducted in the U.S. in 325 prepubescent children (244 males and 81 females) aged 4 to 11 years. The mean growth velocities at 52 weeks observed in the intent-to-treat population were 6.32 cm/year in the placebo group (n = 76), 6.07 cm/year in the 50-mcg group (n = 98), and 5.66 cm/year in the 100-mcg group (n = 89). An imbalance in the proportion of children entering puberty between groups and a higher dropout rate in the placebo group due to poorly controlled asthma may be confounding factors in interpreting these data. A separate subset analysis of children who remained prepubertal during the trial revealed growth rates at 52 weeks of 6.10 cm/year in the placebo group (n = 57), 5.91 cm/year in the 50-mcg group (n = 74), and 5.67 cm/year in the 100-mcg group (n = 79). In children aged 8.5 years, the mean age of children in this trial, the range for expected growth velocity is: boys – 3 rd percentile = 3.8 cm/year, 50 th percentile = 5.4 cm/year, and 97 th percentile = 7.0 cm/year; girls – 3 rd percentile = 4.2 cm/year, 50 th percentile = 5.7 cm/year, and 97 th percentile = 7.3 cm/year. The clinical relevance of these growth data is not certain. If a child or adolescent on any corticosteroid appears to have growth suppression, the possibility that he/she is particularly sensitive to this effect of corticosteroids should be considered. The potential growth effects of prolonged treatment should be weighed against the clinical benefits obtained. To minimize the systemic effects of orally inhaled corticosteroids, including fluticasone propionate and salmeterol inhalation powder, each patient should be titrated to the lowest strength that effectively controls his/her asthma [see Dosage and Administration ( 2.1 )] ."
+          ],
+          "url": "https://open.fda.gov/apis/drug/label/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
