@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01T00:39:11.048Z",
+  "updated_at": "2027-01-01T15:18:51.495Z",
   "results": [
     {
       "fiche": 1,
@@ -2906,7 +2906,7 @@
       "fiche": 49,
       "name": "Aztreonam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T15:18:47.988Z",
+      "searched_at": "2027-01-01T15:18:51.495Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9904,7 +9904,7 @@
       "fiche": 182,
       "name": "Escitalopram",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T15:18:47.988Z",
+      "searched_at": "2027-01-01T15:18:51.495Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10083,7 +10083,7 @@
         },
         {
           "source": "PubMed/NCBI",
-          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43144736,42887787,42349740,43201873,43205118"
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43144736,43205118,42887787,42349740,43201873"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -11556,7 +11556,7 @@
       "fiche": 210,
       "name": "Formoterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T15:18:47.988Z",
+      "searched_at": "2027-01-01T15:18:51.495Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11766,6 +11766,13 @@
           "title": "Real-world outcomes following MART initiation in paediatric asthma: a single-centre service evaluation.",
           "published": "2026 Dec 21",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43132590/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42067424",
+          "title": "Recent advances in pediatric pulmonology and allergy: Articles of interest to fellows. Subclinical small airway dysfunction, anti-inflammatory reliever therapy, and biologic treatment in pediatric asthma.",
+          "published": "2027 Mar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42067424/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -21279,7 +21286,7 @@
       "fiche": 368,
       "name": "Propofol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T15:18:47.988Z",
+      "searched_at": "2027-01-01T15:18:51.495Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -24392,7 +24399,7 @@
       "fiche": 425,
       "name": "Timolol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T15:18:47.988Z",
+      "searched_at": "2027-01-01T15:18:51.495Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -24961,7 +24968,7 @@
       "fiche": 433,
       "name": "Tramadol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T15:18:47.988Z",
+      "searched_at": "2027-01-01T15:18:51.495Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -25216,6 +25223,20 @@
           ],
           "pediatric_use": [],
           "url": "https://open.fda.gov/apis/drug/label/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42526741",
+          "title": "Long-acting narcotic multimodal anesthesia versus standard of care anesthesia for hallux valgus patients undergoing a percutaneous distal metatarsal osteotomy: A multi-center randomized controlled trial.",
+          "published": "2027 Jan-Feb",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42526741/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43253758",
+          "title": "Creatinine normalization in routine urine drug testing: impact on drug test classification across patient populations.",
+          "published": "2026 Dec 29",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43253758/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
