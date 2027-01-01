@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31T21:18:16.000Z",
+  "updated_at": "2027-01-01T00:39:11.048Z",
   "results": [
     {
       "fiche": 1,
@@ -243,7 +243,7 @@
       "fiche": 5,
       "name": "Ácido Acetilsalicílico (AAS)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -1149,7 +1149,7 @@
       "fiche": 24,
       "name": "Alprazolam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -2398,7 +2398,7 @@
       "fiche": 43,
       "name": "Atenolol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -3771,7 +3771,7 @@
       "fiche": 66,
       "name": "Bosentana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5171,7 +5171,7 @@
       "fiche": 92,
       "name": "Cefaclor",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5428,7 +5428,7 @@
       "fiche": 95,
       "name": "Cefalotina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5539,7 +5539,7 @@
       "fiche": 100,
       "name": "Ceftarolina Fosamila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -5740,7 +5740,7 @@
       "fiche": 107,
       "name": "Escetamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -7644,7 +7644,7 @@
       "fiche": 136,
       "name": "Colagenase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -8868,7 +8868,7 @@
       "fiche": 160,
       "name": "Diclofenaco (Potássico / Sódico /",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9165,7 +9165,7 @@
       "fiche": 165,
       "name": "Dimenidrinato + Piridoxina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9181,7 +9181,7 @@
       "fiche": 166,
       "name": "Dipirona Sódica (Metamizol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -9569,7 +9569,7 @@
       "fiche": 175,
       "name": "Emulsão Lipídica 20%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -10611,7 +10611,7 @@
       "fiche": 192,
       "name": "Fator VIIa Recombinante",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -10959,7 +10959,7 @@
       "fiche": 198,
       "name": "Ferro Aminoácido Quelato (Glicinato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11245,7 +11245,7 @@
       "fiche": 205,
       "name": "Fludrocortisona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -11501,7 +11501,7 @@
       "fiche": 208,
       "name": "Fluticasona (Furoato / Propionato)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -12696,7 +12696,7 @@
       "fiche": 221,
       "name": "Gramicidina + Triancinolona + Neomicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13365,7 +13365,7 @@
       "fiche": 233,
       "name": "Hidroxiquinolina + Trolamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -15371,7 +15371,7 @@
       "fiche": 270,
       "name": "Levodopa + Benserazida / Carbidopa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -16320,7 +16320,7 @@
       "fiche": 287,
       "name": "Mebeverina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17715,7 +17715,7 @@
       "fiche": 303,
       "name": "Milrinona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -19659,7 +19659,7 @@
       "fiche": 337,
       "name": "Oxigênio Medicinal",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -20452,7 +20452,7 @@
       "fiche": 355,
       "name": "Poliestirenossulfonato de Cálcio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -20515,7 +20515,7 @@
       "fiche": 358,
       "name": "Poractanto Alfa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -23090,7 +23090,7 @@
       "fiche": 397,
       "name": "Soro Antiescorpiônico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -23390,7 +23390,7 @@
       "fiche": 406,
       "name": "Sulfametoxazol + Trimetoprima (Co-Trimoxazol)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -24197,7 +24197,7 @@
       "fiche": 423,
       "name": "Ticagrelor",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -25412,7 +25412,7 @@
       "fiche": 438,
       "name": "Valganciclovir",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -25568,8 +25568,8 @@
         {
           "source": "PubMed/NCBI",
           "id": "43111316",
-          "title": "Cost-effectiveness of urine-based screening for congenital cytomegalovirus infection in newborns in Japan: focusing on hearing-related outcomes.",
-          "published": "2026 Nov 30",
+          "title": "Cost-Effectiveness of Urine-Based Screening for Congenital Cytomegalovirus Infection in Newborns in Japan: Focusing on Hearing-Related Outcomes.",
+          "published": "2026 Dec 4",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43111316/"
         },
         {
@@ -25766,7 +25766,7 @@
       "fiche": 442,
       "name": "Verapamil",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -26324,7 +26324,7 @@
       "fiche": 453,
       "name": "Rivastigmina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26403,7 +26403,7 @@
       "fiche": 457,
       "name": "Mepolizumabe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26887,7 +26887,7 @@
       "fiche": 471,
       "name": "Fator XIII da Coagulação Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -26990,7 +26990,7 @@
       "fiche": 476,
       "name": "Cloreto de Cálcio 10%",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27255,7 +27255,7 @@
       "fiche": 483,
       "name": "Carboximaltose Férrica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27600,7 +27600,7 @@
       "fiche": 491,
       "name": "Fator IX da Coagulação Humana",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-25T00:35:14.169Z",
+      "searched_at": "2027-01-01T00:39:11.048Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
