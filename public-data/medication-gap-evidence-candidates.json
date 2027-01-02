@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-02T03:19:32.513Z",
+  "updated_at": "2027-01-02T09:18:20.067Z",
   "results": [
     {
       "fiche": 1,
@@ -17467,7 +17467,7 @@
       "fiche": 301,
       "name": "Midazolam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T06:24:40.063Z",
+      "searched_at": "2027-01-02T09:18:20.067Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -17744,8 +17744,22 @@
           "source": "PubMed/NCBI",
           "id": "43181304",
           "title": "Dissociation features and the relationship to antidepressant efficacy after esketamine infusion in adolescents with major depression: A longitudinal controlled trial.",
-          "published": "2026 Dec 13",
+          "published": "2027 Mar 15",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43181304/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "42823236",
+          "title": "Non-pharmacological and complementary interventions for comfort promotion in pediatric intensive care units: A systematic review.",
+          "published": "2027 Jan-Feb",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42823236/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43245105",
+          "title": "Effect of Immersive Virtual Reality Vs Intranasal Midazolam on Preoperative Anxiety in Children Undergoing Inhalational Induction of Anesthesia: A Prospective Randomized Controlled Study.",
+          "published": "2026 Dec 28",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43245105/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
