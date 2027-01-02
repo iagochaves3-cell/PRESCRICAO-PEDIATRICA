@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01T15:18:51.495Z",
+  "updated_at": "2027-01-02T03:19:32.513Z",
   "results": [
     {
       "fiche": 1,
@@ -686,7 +686,7 @@
       "fiche": 18,
       "name": "Agalsidase Beta",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -785,6 +785,10 @@
           "title": "Anti-Drug Antibodies in Patients with Fabry Disease Treated with Agalsidase-Alpha or -Beta: A Retrospective Italian Multicenter Study.",
           "published": "2026 Nov 5",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43027371/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=43027371,42835831,42620782,42403387,42037649"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -911,7 +915,7 @@
       "fiche": 21,
       "name": "Alfa-Dornase (Dornase Alfa)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -4577,7 +4581,7 @@
       "fiche": 83,
       "name": "Canabidiol (CBD)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4781,7 +4785,7 @@
       "fiche": 85,
       "name": "Carbamazepina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4858,7 +4862,7 @@
       "fiche": 86,
       "name": "Carbocisteína",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4889,7 +4893,7 @@
       "fiche": 87,
       "name": "Carbonato de Cálcio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -4945,7 +4949,7 @@
       "fiche": 90,
       "name": "Carvedilol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5132,7 +5136,7 @@
       "fiche": 91,
       "name": "Caspofungina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5334,7 +5338,7 @@
       "fiche": 93,
       "name": "Cefadroxila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5365,7 +5369,7 @@
       "fiche": 94,
       "name": "Cefalexina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5460,7 +5464,7 @@
       "fiche": 97,
       "name": "Cefepima",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5507,7 +5511,7 @@
       "fiche": 99,
       "name": "Cefoxitina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5555,7 +5559,7 @@
       "fiche": 101,
       "name": "Ceftazidima",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5622,7 +5626,7 @@
       "fiche": 102,
       "name": "Ceftazidima + Avibactam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -5709,7 +5713,7 @@
       "fiche": 106,
       "name": "Celecoxibe",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5756,7 +5760,7 @@
       "fiche": 108,
       "name": "Cetirizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5811,7 +5815,7 @@
       "fiche": 109,
       "name": "Cetoconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5875,7 +5879,7 @@
       "fiche": 111,
       "name": "Cetotifeno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5899,7 +5903,7 @@
       "fiche": 112,
       "name": "Ciclopirox Olamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -5946,7 +5950,7 @@
       "fiche": 113,
       "name": "Ciclosporina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6037,7 +6041,7 @@
       "fiche": 114,
       "name": "Cimetidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6132,7 +6136,7 @@
       "fiche": 117,
       "name": "Ciprofloxacino",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -6195,7 +6199,7 @@
       "fiche": 118,
       "name": "Cisatracúrio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6251,7 +6255,7 @@
       "fiche": 120,
       "name": "Claritromicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -6342,7 +6346,7 @@
       "fiche": 121,
       "name": "Clindamicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -6405,7 +6409,7 @@
       "fiche": 122,
       "name": "Clioquinol + Hidrocortisona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -6825,7 +6829,7 @@
       "fiche": 125,
       "name": "Clomipramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7024,7 +7028,7 @@
       "fiche": 127,
       "name": "Clonidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7108,7 +7112,7 @@
       "fiche": 128,
       "name": "Cloperastina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7139,7 +7143,7 @@
       "fiche": 129,
       "name": "Clopidogrel",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7358,7 +7362,7 @@
       "fiche": 131,
       "name": "Cloreto de Sódio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7382,7 +7386,7 @@
       "fiche": 132,
       "name": "Cloroquina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7459,7 +7463,7 @@
       "fiche": 133,
       "name": "Clorpromazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7529,7 +7533,7 @@
       "fiche": 134,
       "name": "Clotrimazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7620,7 +7624,7 @@
       "fiche": 135,
       "name": "Codeína",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7660,7 +7664,7 @@
       "fiche": 137,
       "name": "Colchicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7739,7 +7743,7 @@
       "fiche": 139,
       "name": "Colestiramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -7882,7 +7886,7 @@
       "fiche": 145,
       "name": "Dantroleno Sódico",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7913,7 +7917,7 @@
       "fiche": 146,
       "name": "Daptomicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -7976,7 +7980,7 @@
       "fiche": 147,
       "name": "Deferasirox",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8167,7 +8171,7 @@
       "fiche": 148,
       "name": "Deferoxamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8198,7 +8202,7 @@
       "fiche": 149,
       "name": "Deflazacorte",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -8214,7 +8218,7 @@
       "fiche": 150,
       "name": "Deltametrina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8246,7 +8250,7 @@
       "fiche": 151,
       "name": "Desloratadina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8277,7 +8281,7 @@
       "fiche": 152,
       "name": "Desmopressina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8340,7 +8344,7 @@
       "fiche": 153,
       "name": "Desonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8363,7 +8367,7 @@
       "fiche": 154,
       "name": "Dexametasona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8447,7 +8451,7 @@
       "fiche": 155,
       "name": "Dexclorfeniramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8485,7 +8489,7 @@
       "fiche": 156,
       "name": "Dexmedetomidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8592,7 +8596,7 @@
       "fiche": 158,
       "name": "Diazepam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8803,6 +8807,20 @@
           "title": "Massive Noradrenaline Intravenous Bolus: Successful ICU Management of an Accidental Wrong-Drug Administration: A Case Report, Buea Regional Hospital.",
           "published": "2026 Dec",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43144004/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43258669",
+          "title": "Trends in Benzodiazepine and Related Z-Drug Dispensing Among Youth Aged ≤19 Years - United States, 2021-2025.",
+          "published": "2026 Dec 30",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258669/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43245604",
+          "title": "Choreoathetosis as an early manifestation of severe Pediatric scorpion envenomation: a case report from the Kurdistan region of Iraq.",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43245604/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -8814,7 +8832,7 @@
       "fiche": 159,
       "name": "Diazóxido",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -8884,7 +8902,7 @@
       "fiche": 161,
       "name": "Difenidramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -8931,7 +8949,7 @@
       "fiche": 162,
       "name": "Digoxina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9142,7 +9160,7 @@
       "fiche": 164,
       "name": "Dimenidrinato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9197,7 +9215,7 @@
       "fiche": 167,
       "name": "Dobutamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9260,7 +9278,7 @@
       "fiche": 168,
       "name": "Domperidona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9299,7 +9317,7 @@
       "fiche": 169,
       "name": "Dopamina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9397,7 +9415,7 @@
       "fiche": 170,
       "name": "Doxazosina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9420,7 +9438,7 @@
       "fiche": 171,
       "name": "Doxiciclina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -9506,7 +9524,7 @@
       "fiche": 173,
       "name": "Ebastina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9787,7 +9805,7 @@
       "fiche": 179,
       "name": "Epinastina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -9818,7 +9836,7 @@
       "fiche": 180,
       "name": "Eritromicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10253,7 +10271,7 @@
       "fiche": 185,
       "name": "Esomeprazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10285,7 +10303,7 @@
       "fiche": 186,
       "name": "Espiramicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10324,7 +10342,7 @@
       "fiche": 187,
       "name": "Espironolactona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10379,7 +10397,7 @@
       "fiche": 188,
       "name": "Etambutol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10470,7 +10488,7 @@
       "fiche": 189,
       "name": "Etomidato",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10548,7 +10566,7 @@
       "fiche": 191,
       "name": "Famotidina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10627,7 +10645,7 @@
       "fiche": 193,
       "name": "Fenilefrina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10690,7 +10708,7 @@
       "fiche": 194,
       "name": "Fenitoína Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10714,7 +10732,7 @@
       "fiche": 195,
       "name": "Fenobarbital",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -10805,7 +10823,7 @@
       "fiche": 196,
       "name": "Fenoterol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10896,7 +10914,7 @@
       "fiche": 197,
       "name": "Fentanila",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -10975,7 +10993,7 @@
       "fiche": 199,
       "name": "Ferro Polimaltosado",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11007,7 +11025,7 @@
       "fiche": 200,
       "name": "Fexofenadina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11031,7 +11049,7 @@
       "fiche": 201,
       "name": "Filgrastim (G-CSF)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -11154,7 +11172,7 @@
       "fiche": 204,
       "name": "Fluconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -11438,7 +11456,7 @@
       "fiche": 207,
       "name": "Fluoxetina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -11517,7 +11535,7 @@
       "fiche": 209,
       "name": "Fomepizol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11800,7 +11818,7 @@
       "fiche": 212,
       "name": "Furosemida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -11863,7 +11881,7 @@
       "fiche": 213,
       "name": "Gabapentina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12290,7 +12308,7 @@
       "fiche": 216,
       "name": "Gentamicina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12383,7 +12401,7 @@
       "fiche": 218,
       "name": "Glicose",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -12901,7 +12919,7 @@
       "fiche": 224,
       "name": "Hedera Helix",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13046,7 +13064,7 @@
       "fiche": 226,
       "name": "Hidralazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13093,7 +13111,7 @@
       "fiche": 227,
       "name": "Hidroclorotiazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13156,7 +13174,7 @@
       "fiche": 228,
       "name": "Hidrocortisona",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13233,7 +13251,7 @@
       "fiche": 229,
       "name": "Hidroxicloroquina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13388,7 +13406,7 @@
       "fiche": 234,
       "name": "Hidroxizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -13443,7 +13461,7 @@
       "fiche": 236,
       "name": "Ibuprofeno",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13684,7 +13702,7 @@
       "fiche": 240,
       "name": "Imiglucerase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "PubMed/NCBI",
@@ -13784,6 +13802,14 @@
           "published": "2012-09-14",
           "doi": "10.1007/s10545-012-9528-4",
           "url": "https://europepmc.org/article/MED/22976765"
+        },
+        {
+          "source": "Europe PMC",
+          "id": "17492645",
+          "title": "Consequences of diagnostic delays in type 1 Gaucher disease: the need for greater awareness among hematologists-oncologists and an opportunity for early diagnosis and intervention.",
+          "published": "2007-08-01",
+          "doi": "10.1002/ajh.20908",
+          "url": "https://europepmc.org/article/MED/17492645"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -13795,7 +13821,7 @@
       "fiche": 241,
       "name": "Imipenem + Cilastatina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13851,7 +13877,7 @@
       "fiche": 242,
       "name": "Imipramina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -13914,7 +13940,7 @@
       "fiche": 243,
       "name": "Imunoglobulina Humana Anti-Hepatite B",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13962,7 +13988,7 @@
       "fiche": 246,
       "name": "Imunoglobulina Humana Intravenosa",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -13978,7 +14004,7 @@
       "fiche": 247,
       "name": "Indometacina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14080,7 +14106,7 @@
       "fiche": 250,
       "name": "Insulina Glargina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14152,7 +14178,7 @@
       "fiche": 252,
       "name": "Insulina Lispro",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14192,7 +14218,7 @@
       "fiche": 254,
       "name": "Insulina Regular (Humana)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -14208,7 +14234,7 @@
       "fiche": 255,
       "name": "Iodeto de Potássio",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14248,7 +14274,7 @@
       "fiche": 257,
       "name": "Isoflurano",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14325,7 +14351,7 @@
       "fiche": 258,
       "name": "Isoniazida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14432,7 +14458,7 @@
       "fiche": 260,
       "name": "Itraconazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14523,7 +14549,7 @@
       "fiche": 261,
       "name": "Ivermectina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14623,7 +14649,7 @@
       "fiche": 263,
       "name": "Lacosamida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14655,7 +14681,7 @@
       "fiche": 264,
       "name": "Lactulose",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14813,7 +14839,7 @@
       "fiche": 265,
       "name": "Lamotrigina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14876,7 +14902,7 @@
       "fiche": 266,
       "name": "Lansoprazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -14967,7 +14993,7 @@
       "fiche": 267,
       "name": "Laronidase",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15074,6 +15100,10 @@
             "8.4 Pediatric Use The safety and effectiveness of ALDURAZYME have been established for the treatment of pediatric patients with Hurler and Hurler-Scheie forms of Mucopolysaccharidosis I (MPS I) and the treatment of pediatric patients with the Scheie form of MPS I who have moderate to severe symptoms. The safety and effectiveness ALDURAZYME for the treatment of mildly affected pediatric patients with the Scheie form have not been established. Use of ALDURAZYME for these indications is supported by evidence from an adequate and well-controlled clinical study (Study1) with an open label extension (Study 2) in adult and pediatric patients with MPS I, and from an open label, uncontrolled clinical study in pediatric patients with MPS I, 6 months to 5 years of age (Study 3). The safety and effectiveness of ALDURAZYME in pediatric patients 6 months of age to 5 years of age was found to be similar to pediatric patients 6 to 18 years of age and adults for these indications [see Adverse Reactions (6.1) , Clinical Studies (14) ]."
           ],
           "url": "https://open.fda.gov/apis/drug/label/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "error": "429 Too Many Requests: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42880930,41353341,20301341,41272769,41163043"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -15085,7 +15115,7 @@
       "fiche": 268,
       "name": "Levetiracetam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15336,6 +15366,27 @@
           "title": "Longitudinal electroencephalographic outcomes of brivaracetam versus levetiracetam or valproate in children with self-limited epilepsy with centrotemporal spikes: A target trial emulation.",
           "published": "2026 Dec 21",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222808/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43263458",
+          "title": "Antiseizure Medication Use Among Children with Status Epilepticus Across US Children's Hospitals: Temporal Trends and Hospital Variation, 2016-2024.",
+          "published": "2026 Dec 31",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263458/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43245047",
+          "title": "A scoping review of antiseizure medication clinical guidelines for high- and upper-middle-income countries.",
+          "published": "2026 Dec 28",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43245047/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43258347",
+          "title": "Divergent reporting signals for drug reaction with eosinophilia and systemic symptoms and haemophagocytic lymphohistiocytosis associated with antiseizure medications: A disproportionality analysis.",
+          "published": "2026 Dec 22",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258347/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
@@ -15347,7 +15398,7 @@
       "fiche": 269,
       "name": "Levocetirizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15394,7 +15445,7 @@
       "fiche": 271,
       "name": "Levodropropizina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15418,7 +15469,7 @@
       "fiche": 272,
       "name": "Levofloxacino",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15488,7 +15539,7 @@
       "fiche": 273,
       "name": "Levomepromazina",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15560,7 +15611,7 @@
       "fiche": 275,
       "name": "Levotiroxina Sódica",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -15576,7 +15627,7 @@
       "fiche": 276,
       "name": "Lidocaína",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -15886,7 +15937,7 @@
       "fiche": 282,
       "name": "Lorazepam",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -16129,7 +16180,7 @@
       "fiche": 284,
       "name": "Macrogol 3350 / 4000 (PEG)",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -17236,7 +17287,7 @@
       "fiche": 298,
       "name": "Metronidazol / Benzoilmetronidazol",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27292,7 +27343,7 @@
       "fiche": 484,
       "name": "Azul de Metileno (Cloreto de",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T03:19:20.862Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27332,7 +27383,7 @@
       "fiche": 486,
       "name": "Ciclesonida",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T03:19:20.862Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "openFDA drug label",
@@ -27669,7 +27720,7 @@
       "fiche": 494,
       "name": "Baloxavir Marboxil",
       "resolution": "AUTO_RESEARCH_PENDING",
-      "searched_at": "2026-12-26T00:35:08.085Z",
+      "searched_at": "2027-01-02T03:19:32.513Z",
       "candidate_sources": [
         {
           "source": "Europe PMC",
@@ -27805,6 +27856,13 @@
           "title": "Baloxavir marboxil, favipiravir, or oseltamivir in patients with non-severe symptomatic seasonal influenza (AD ASTRA): a phase 2, open-label, adaptive, randomised controlled trial.",
           "published": "2027 Jan",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42520824/"
+        },
+        {
+          "source": "PubMed/NCBI",
+          "id": "43242110",
+          "title": "Baloxavir Treatment of Children With Influenza, Hospitalization Risk, and Key Issues.",
+          "published": "2026 Dec 26",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242110/"
         }
       ],
       "operational_status": "NOT_PROMOTED",
